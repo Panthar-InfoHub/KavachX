@@ -19,12 +19,12 @@ const NAVBAR_CONFIG: NavbarConfig = {
     },
     menu: [
         {
-            label: "Suraksha Kavach",
-            href: "/suraksha-kavach"
-        },
-        {
             label: "Kairos",
             href: "/kairos"
+        },
+        {
+            label: "Suraksha Kavach",
+            href: "/suraksha-kavach"
         },
         {
             label: "Blogs",
@@ -49,10 +49,15 @@ const NAVBAR_CONFIG: NavbarConfig = {
                     heading: "Policy",
                     links: [
                         { text: "Privacy Policy", href: "#" },
+                        { text: "Delete Account", href: "/delete-account" },
                         // { text: "Help Center", href: "#" },
                     ],
                 },
             ],
+        },
+        {
+            label: "Investors",
+            href: "/investors"
         },
     ],
 };
