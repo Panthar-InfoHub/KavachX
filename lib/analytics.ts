@@ -7,6 +7,13 @@ export type AnalyticsEvent =
       };
     }
   | {
+      name: "account_deletion_request";
+      params: {
+        form_name: "account_deletion";
+        status: "success";
+      };
+    }
+  | {
       name: "form_error";
       params: {
         form_name: string;
@@ -231,6 +238,18 @@ export function trackEvent(event: AnalyticsEvent): void {
             {
               form_name: event.params.form_name,
               error_type: event.params.error_type,
+            },
+            true
+          );
+          break;
+
+        case "account_deletion_request":
+          // Meta Custom Event: AccountDeletionRequest (no PII)
+          trackMetaEvent(
+            "AccountDeletionRequest",
+            {
+              content_name: event.params.form_name,
+              status: event.params.status,
             },
             true
           );

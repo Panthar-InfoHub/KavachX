@@ -49,6 +49,7 @@ const NAVBAR_CONFIG: NavbarConfig = {
                     heading: "Policy",
                     links: [
                         { text: "Privacy Policy", href: "#" },
+                        { text: "Delete Account", href: "/delete-account" },
                         // { text: "Help Center", href: "#" },
                     ],
                 },

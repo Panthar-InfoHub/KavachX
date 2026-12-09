@@ -53,6 +53,7 @@ export function Footer() {
               </button>
               <Link href="/achievements" className="text-sm text-gray-400 hover:text-white transition-colors font-medium tracking-wide">Achievements</Link>
               <Link href="/resources" className="text-sm text-gray-400 hover:text-white transition-colors font-medium tracking-wide">Resources</Link>
+              <Link href="/delete-account" className="text-sm text-gray-400 hover:text-white transition-colors font-medium tracking-wide">Delete Account</Link>
             </div>
           </div>
 
