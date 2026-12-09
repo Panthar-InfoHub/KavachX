@@ -19,12 +19,12 @@ const NAVBAR_CONFIG: NavbarConfig = {
     },
     menu: [
         {
-            label: "Suraksha Kavach",
-            href: "/suraksha-kavach"
-        },
-        {
             label: "Kairos",
             href: "/kairos"
+        },
+        {
+            label: "Suraksha Kavach",
+            href: "/suraksha-kavach"
         },
         {
             label: "Blogs",
@@ -53,6 +53,10 @@ const NAVBAR_CONFIG: NavbarConfig = {
                     ],
                 },
             ],
+        },
+        {
+            label: "Investors",
+            href: "/investors"
         },
     ],
 };
