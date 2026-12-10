@@ -15,6 +15,7 @@ interface LegalDocumentLayoutProps {
     href: string;
     description: string;
   };
+  showDraftNotice?: boolean;
   children: ReactNode;
 }
 
@@ -26,6 +27,7 @@ export function LegalDocumentLayout({
   lastUpdatedDate,
   toc,
   crossLink,
+  showDraftNotice = true,
   children,
 }: LegalDocumentLayoutProps) {
   return (
@@ -71,15 +73,17 @@ export function LegalDocumentLayout({
           </div>
 
           {/* Legal Draft Notice */}
-          <div className="mt-6 rounded-xl border border-amber-200 bg-amber-50/70 px-4 py-3 text-xs sm:text-sm leading-relaxed text-amber-950">
-            <strong className="font-semibold">Implementation Draft Notice:</strong>{" "}
-            Sections marked{" "}
-            <code className="rounded bg-amber-100 px-1.5 py-0.5 font-mono text-[11px] font-semibold text-amber-900">
-              [REQUIRES LEGAL CONFIRMATION]
-            </code>{" "}
-            indicate business, entity, retention, or jurisdictional details that
-            must be confirmed by legal counsel prior to formal publication.
-          </div>
+          {showDraftNotice && (
+            <div className="mt-6 rounded-xl border border-amber-200 bg-amber-50/70 px-4 py-3 text-xs sm:text-sm leading-relaxed text-amber-950">
+              <strong className="font-semibold">Implementation Draft Notice:</strong>{" "}
+              Sections marked{" "}
+              <code className="rounded bg-amber-100 px-1.5 py-0.5 font-mono text-[11px] font-semibold text-amber-900">
+                [REQUIRES LEGAL CONFIRMATION]
+              </code>{" "}
+              indicate business, entity, retention, or jurisdictional details that
+              must be confirmed by legal counsel prior to formal publication.
+            </div>
+          )}
         </div>
       </header>
 
