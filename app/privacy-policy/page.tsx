@@ -55,6 +55,10 @@ const PRIVACY_TOC: LegalTocItem[] = [
     id: "grievance-officer-and-contact",
     title: "15. Grievance Officer and Contact",
   },
+  {
+    id: "google-sign-in-and-google-user-data",
+    title: "16. Google Sign-In and Google User Data",
+  },
 ];
 
 const DATA_RETENTION_ROWS = [
@@ -613,6 +617,113 @@ export default function PrivacyPolicyPage() {
             complaint with the Data Protection Board of India, once it is in
             operation, or with any other authority having jurisdiction.
           </p>
+        </LegalSection>
+
+        <LegalSection
+          id="google-sign-in-and-google-user-data"
+          title="16. Google Sign-In and Google User Data"
+        >
+          <div className="space-y-4">
+            <div>
+              <h3 className="font-syne text-base sm:text-lg font-semibold text-[#05051A] mb-2">
+                Authentication Through Google
+              </h3>
+              <p>
+                KavachX provides users with the option to authenticate using
+                their Google account.
+              </p>
+              <p className="mt-2">
+                When a user chooses Google Sign-In, we access limited
+                information from Google, specifically:
+              </p>
+              <ul className="list-disc pl-5 space-y-2 mt-2">
+                <li>
+                  <strong>Google Account Identifier:</strong> Used to uniquely
+                  identify the user&apos;s Google account and authenticate them
+                  within KavachX.
+                </li>
+                <li>
+                  <strong>Email Address:</strong> Used for account
+                  identification and authentication purposes.
+                </li>
+              </ul>
+              <p className="mt-2">
+                We do not access Google Contacts, Google Drive, Gmail messages,
+                Calendar data, or any other Google services or personal
+                information.
+              </p>
+            </div>
+
+            <div>
+              <h3 className="font-syne text-base sm:text-lg font-semibold text-[#05051A] mb-2">
+                Purpose of Data Usage
+              </h3>
+              <p>
+                The information obtained through Google Sign-In is used
+                exclusively to:
+              </p>
+              <ul className="list-disc pl-5 space-y-2 mt-2">
+                <li>Authenticate users securely.</li>
+                <li>
+                  Identify and associate a Google account with a KavachX
+                  account.
+                </li>
+                <li>
+                  Prevent unauthorized access and maintain account security.
+                </li>
+              </ul>
+              <p className="mt-2">
+                Users provide their name and other required profile information
+                separately during registration on KavachX. We do not rely on
+                Google&apos;s profile information for this purpose.
+              </p>
+            </div>
+
+            <div>
+              <h3 className="font-syne text-base sm:text-lg font-semibold text-[#05051A] mb-2">
+                Data Storage and Retention
+              </h3>
+              <p>
+                The Google account identifier and email address may be securely
+                stored and associated with the user&apos;s KavachX account to
+                facilitate authentication and account management.
+              </p>
+              <p className="mt-2">
+                This information is retained while the user&apos;s account
+                remains active or as required by applicable laws.
+              </p>
+              <p className="mt-2">
+                Upon account deletion, associated Google authentication
+                information is deleted, except where retention is legally
+                required.
+              </p>
+            </div>
+
+            <div>
+              <h3 className="font-syne text-base sm:text-lg font-semibold text-[#05051A] mb-2">
+                Data Sharing
+              </h3>
+              <p>
+                We do not sell, rent, or share Google user data with third
+                parties for advertising or marketing purposes.
+              </p>
+              <p className="mt-2">
+                Google authentication information is used only to provide and
+                maintain the authentication functionality of KavachX.
+              </p>
+            </div>
+
+            <div>
+              <h3 className="font-syne text-base sm:text-lg font-semibold text-[#05051A] mb-2">
+                Google API Services User Data Policy
+              </h3>
+              <p>
+                Our use and transfer of information received from Google APIs
+                will adhere to the Google API Services User Data Policy,
+                including the Limited Use requirements.
+              </p>
+            </div>
+          </div>
         </LegalSection>
       </LegalDocumentLayout>
     </main>
