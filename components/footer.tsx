@@ -37,6 +37,7 @@ export function Footer() {
             <div className="flex flex-col gap-3">
               <Link href="/suraksha-kavach" className="text-sm text-gray-400 hover:text-white transition-colors font-medium tracking-wide">Suraksha Kavach</Link>
               <Link href="/kairos" className="text-sm text-gray-400 hover:text-white transition-colors font-medium tracking-wide">Kairos</Link>
+              <Link href="/store" className="text-sm text-gray-400 hover:text-white transition-colors font-medium tracking-wide">Store</Link>
               <Link href="/blogs" className="text-sm text-gray-400 hover:text-white transition-colors font-medium tracking-wide">Blogs</Link>
               <Link href="/team" className="text-sm text-gray-400 hover:text-white transition-colors font-medium tracking-wide">Team</Link>
               <button
