@@ -30,9 +30,10 @@ export type AuthorizationResult =
  * 4. Returns { authorized: true, user, session } if authenticated as admin.
  */
 export async function requireAdmin(): Promise<AuthorizationResult> {
+  const requestHeaders = await headers();
   const auth = await getAuth();
   const session = await auth.api.getSession({
-    headers: await headers(),
+    headers: requestHeaders,
   });
 
   if (!session || !session.user) {

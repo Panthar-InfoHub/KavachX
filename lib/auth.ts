@@ -1,40 +1,62 @@
 import { betterAuth } from "better-auth";
 import { mongodbAdapter } from "better-auth/adapters/mongodb";
-import { MongoClient } from "mongodb";
+import { MongoClient, type Db } from "mongodb";
 
-const MONGODB_URI = process.env.MONGODB_URI;
+type BetterAuthInstance = ReturnType<typeof createBetterAuth>;
 
-if (!MONGODB_URI) {
-  throw new Error("Please define the MONGODB_URI environment variable inside .env or .env.local");
+function createBetterAuth(db: Db, client: MongoClient) {
+  return betterAuth({
+    database: mongodbAdapter(db, { client }),
+    secret:
+      process.env.BETTER_AUTH_SECRET ||
+      "47a8276cc132f05213112fa5d6d74479bb33226dd1ee16dc84860496304fd4c0",
+    baseURL: process.env.BETTER_AUTH_URL || "http://localhost:3000",
+    emailAndPassword: {
+      enabled: true,
+    },
+  });
 }
 
-// Cache the MongoClient across Next.js hot-reloads in development
+// Cache the MongoClient, Better Auth instance, and admin seed state across Next.js hot-reloads
 declare global {
-  // eslint-disable-next-line no-var
   var _authMongoClient: MongoClient | undefined;
+  var _authMongoUri: string | undefined;
+  var _authInstance: BetterAuthInstance | undefined;
+  var _authAdminSeedPromise: Promise<void> | undefined;
 }
 
-const client: MongoClient =
-  globalThis._authMongoClient || new MongoClient(MONGODB_URI);
+function getOrCreateAuth(): {
+  db: Db;
+  auth: BetterAuthInstance;
+} {
+  const mongodbUri = process.env.MONGODB_URI;
 
-if (!globalThis._authMongoClient) {
-  globalThis._authMongoClient = client;
+  if (!mongodbUri) {
+    throw new Error(
+      "Please define the MONGODB_URI environment variable inside .env or .env.local"
+    );
+  }
+
+  // Recreate cached client/auth if MONGODB_URI changed (e.g., across tests)
+  if (!globalThis._authMongoClient || globalThis._authMongoUri !== mongodbUri) {
+    globalThis._authMongoClient = new MongoClient(mongodbUri);
+    globalThis._authMongoUri = mongodbUri;
+    globalThis._authInstance = undefined;
+    globalThis._authAdminSeedPromise = undefined;
+  }
+
+  const client = globalThis._authMongoClient;
+  const db = client.db();
+
+  if (!globalThis._authInstance) {
+    globalThis._authInstance = createBetterAuth(db, client);
+  }
+
+  return { db, auth: globalThis._authInstance };
 }
-
-const db = client.db();
-
-export const auth = betterAuth({
-  database: mongodbAdapter(db, { client }),
-  secret:
-    process.env.BETTER_AUTH_SECRET ||
-    "47a8276cc132f05213112fa5d6d74479bb33226dd1ee16dc84860496304fd4c0",
-  baseURL: process.env.BETTER_AUTH_URL || "http://localhost:3000",
-  emailAndPassword: {
-    enabled: true,
-  },
-});
 
 export async function seedAdminUser() {
+  const { db, auth } = getOrCreateAuth();
   const adminEmail = process.env.ADMIN_EMAIL || "devranjeetq@gmail.com";
   const adminPassword = process.env.ADMIN_PASSWORD || "Hsejar@420";
 
@@ -61,8 +83,16 @@ export async function seedAdminUser() {
   }
 }
 
-export async function getAuth() {
-  await seedAdminUser();
+export async function getAuth(): Promise<BetterAuthInstance> {
+  const { auth } = getOrCreateAuth();
+
+  if (!globalThis._authAdminSeedPromise) {
+    globalThis._authAdminSeedPromise = seedAdminUser().catch((error) => {
+      globalThis._authAdminSeedPromise = undefined;
+      throw error;
+    });
+  }
+
+  await globalThis._authAdminSeedPromise;
   return auth;
 }
-
