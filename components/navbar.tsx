@@ -188,6 +188,11 @@ export const Navbar: React.FC = () => {
         document.body.style.overflow = isMobileMenuOpen ? "hidden" : "unset";
     }, [isMobileMenuOpen]);
 
+    const isNavItemActive = (href?: string) => {
+        if (!href || href === "#") return false;
+        return pathname === href || (href !== "/" && pathname?.startsWith(`${href}/`));
+    };
+
     const contentVariants: { [key in AnimationDirection]: Variants } = {
         "right-to-left": {
             initial: { opacity: 0, x: 100 },
@@ -223,30 +228,47 @@ export const Navbar: React.FC = () => {
 
                 {/* Desktop Menu */}
                 <ul
-                    className="hidden xl:flex items-center gap-6 xl:gap-8 mx-4 xl:mx-10 shrink-0"
+                    className="hidden xl:flex items-center gap-6 xl:gap-7 mx-4 xl:mx-8 shrink-0"
                     onMouseLeave={closeDropdown}
                 >
-                    {config.menu.map((item, index) => (
-                        <li
-                            key={index}
-                            className="relative"
-                            onMouseEnter={() => item.dropdown && openDropdown(index)}
-                        >
-                            <Link
-                                href={item.href || "#"}
-                                className="text-sm text-white/80 hover:text-white transition whitespace-nowrap"
+                    {config.menu.map((item, index) => {
+                        const isActive = isNavItemActive(item.href);
+                        const showDropdownUnderline = activeMenuItemIndex === index && isDropdownOpen;
+                        return (
+                            <li
+                                key={item.href || item.label}
+                                className="relative"
+                                onMouseEnter={() => item.dropdown && openDropdown(index)}
                             >
-                                {item.label}
-                            </Link>
+                                <Link
+                                    href={item.href || "#"}
+                                    aria-current={isActive ? "page" : undefined}
+                                    className={cn(
+                                        "relative inline-flex items-center text-sm transition whitespace-nowrap py-1 rounded-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/60",
+                                        isActive
+                                            ? "text-white font-semibold"
+                                            : "text-white/75 hover:text-white"
+                                    )}
+                                >
+                                    {item.label}
+                                </Link>
 
-                            {activeMenuItemIndex === index && isDropdownOpen && (
-                                <motion.div
-                                    layoutId="underline"
-                                    className="absolute bottom-[-6px] left-0 right-0 h-[1px] bg-white/80"
-                                />
-                            )}
-                        </li>
-                    ))}
+                                {isActive && !showDropdownUnderline && (
+                                    <span
+                                        aria-hidden="true"
+                                        className="absolute -bottom-[3px] left-0 right-0 h-[1.5px] rounded-full bg-white"
+                                    />
+                                )}
+
+                                {showDropdownUnderline && (
+                                    <motion.div
+                                        layoutId="underline"
+                                        className="absolute bottom-[-6px] left-0 right-0 h-[1px] bg-white/80"
+                                    />
+                                )}
+                            </li>
+                        );
+                    })}
                 </ul>
 
                 {/* CTA */}
@@ -276,6 +298,7 @@ export const Navbar: React.FC = () => {
                     className="xl:hidden text-2xl z-[70] relative w-10 h-10 flex items-center justify-center text-white"
                     onClick={toggleMobileMenu}
                     aria-label="Toggle Menu"
+                    aria-expanded={isMobileMenuOpen}
                 >
                     {isMobileMenuOpen ? "✕" : "☰"}
                 </button>
@@ -305,31 +328,46 @@ export const Navbar: React.FC = () => {
                             {/* Inner Close Button for Mobile Menu */}
                             <button
                                 onClick={toggleMobileMenu}
+                                aria-label="Close Menu"
                                 className="absolute top-6 right-8 text-2xl text-white w-10 h-10 flex items-center justify-center"
                             >
                                 ✕
                             </button>
 
-                            <ul className="flex flex-col gap-8 mt-4">
-                                {config.menu.map((item, index) => (
-                                    <li key={index}>
-                                        <div
-                                            className="flex items-center justify-between group cursor-pointer"
-                                            onClick={() => item.dropdown && toggleMobileDropdown(index)}
-                                        >
-                                            <Link
-                                                href={item.href || "#"}
-                                                className="text-2xl font-syne font-bold text-white hover:text-white/70 transition"
-                                                onClick={(e) => {
-                                                    if (item.dropdown) {
-                                                        e.preventDefault();
-                                                    } else {
-                                                        setIsMobileMenuOpen(false);
-                                                    }
-                                                }}
+                            <ul className="flex flex-col gap-6 mt-4">
+                                {config.menu.map((item, index) => {
+                                    const isActive = isNavItemActive(item.href);
+                                    return (
+                                        <li key={item.href || item.label}>
+                                            <div
+                                                className="flex items-center justify-between group cursor-pointer"
+                                                onClick={() => item.dropdown && toggleMobileDropdown(index)}
                                             >
-                                                {item.label}
-                                            </Link>
+                                                <Link
+                                                    href={item.href || "#"}
+                                                    aria-current={isActive ? "page" : undefined}
+                                                    className={cn(
+                                                        "inline-flex items-center gap-3 text-2xl font-syne font-bold transition min-h-11 py-1",
+                                                        isActive
+                                                            ? "text-white"
+                                                            : "text-white/75 hover:text-white"
+                                                    )}
+                                                    onClick={(e) => {
+                                                        if (item.dropdown) {
+                                                            e.preventDefault();
+                                                        } else {
+                                                            setIsMobileMenuOpen(false);
+                                                        }
+                                                    }}
+                                                >
+                                                    {isActive && (
+                                                        <span
+                                                            aria-hidden="true"
+                                                            className="h-2 w-2 rounded-full bg-white shrink-0"
+                                                        />
+                                                    )}
+                                                    <span>{item.label}</span>
+                                                </Link>
                                             {item.dropdown && (
                                                 <span className={cn("text-xl transition-transform", mobileActiveDropdownIndex === index ? "rotate-180" : "")}>
                                                     ↓
@@ -362,7 +400,8 @@ export const Navbar: React.FC = () => {
                                             )}
                                         </AnimatePresence>
                                     </li>
-                                ))}
+                                    );
+                                })}
                             </ul>
 
                             <div className="mt-auto pt-8 border-t border-white/10 mb-4">
