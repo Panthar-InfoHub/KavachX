@@ -1,0 +1,8774 @@
+{
+  "schemaVersion": "1.0.0",
+  "product": "Kairos Edge Box",
+  "sourceBlend": "kairos_edge_box_stage5a.blend",
+  "sourceGlb": "/models/kairos_edge_box.glb",
+  "units": "metres",
+  "blenderUnitScaleLength": 1.0,
+  "coordinateSystem": {
+    "source": "Blender Z-up right-handed (+X right, +Y back/rear, +Z up)",
+    "target": "glTF 2.0 Y-up right-handed (+X right, +Y up, +Z front, -Z rear)",
+    "conversion": {
+      "position": "[x, z, -y]",
+      "quaternionXyzw": "[qx, qz, -qy, qw]",
+      "scale": "[sx, sz, sy]"
+    }
+  },
+  "tolerances": {
+    "maxPositionErrorMm": 0.1,
+    "maxRotationErrorDeg": 0.1,
+    "maxScaleError": 1e-05,
+    "observedMaxPositionErrorMm": 2.1e-06,
+    "observedMaxRotationErrorDeg": 0.0,
+    "observedMaxScaleError": 0.0,
+    "all89WithinTolerance": true
+  },
+  "nodeCount": 89,
+  "sequenceGroups": [
+    {
+      "order": 1,
+      "group": "FASTENERS",
+      "label": "Exterior & Internal Fasteners",
+      "startProgress": 0.0,
+      "endProgress": 0.34,
+      "easing": "cubicInOut",
+      "objectCount": 12,
+      "objects": [
+        "KAIROS_BOTTOM_SCREW_FL",
+        "KAIROS_BOTTOM_SCREW_FR",
+        "KAIROS_BOTTOM_SCREW_RL",
+        "KAIROS_BOTTOM_SCREW_RR",
+        "KAIROS_PCB_SCREW_FL",
+        "KAIROS_PCB_SCREW_FR",
+        "KAIROS_PCB_SCREW_RL",
+        "KAIROS_PCB_SCREW_RR",
+        "KAIROS_TOP_SCREW_FL",
+        "KAIROS_TOP_SCREW_FR",
+        "KAIROS_TOP_SCREW_RL",
+        "KAIROS_TOP_SCREW_RR"
+      ]
+    },
+    {
+      "order": 2,
+      "group": "TOP_COVER",
+      "label": "Top Cover",
+      "startProgress": 0.1,
+      "endProgress": 0.34,
+      "easing": "cubicInOut",
+      "objectCount": 1,
+      "objects": [
+        "KAIROS_TOP_COVER"
+      ]
+    },
+    {
+      "order": 3,
+      "group": "COOLING_ASSEMBLY",
+      "label": "Cooling Assembly",
+      "startProgress": 0.22,
+      "endProgress": 0.48,
+      "easing": "cubicInOut",
+      "objectCount": 12,
+      "objects": [
+        "KAIROS_COOLING_HEATSINK",
+        "KAIROS_HEATSINK_CONTACT_BLOCK",
+        "KAIROS_HEATSINK_FINS",
+        "KAIROS_HEATSINK_SCREW_FL",
+        "KAIROS_HEATSINK_SCREW_FR",
+        "KAIROS_HEATSINK_SCREW_RL",
+        "KAIROS_HEATSINK_SCREW_RR",
+        "KAIROS_HEATSINK_STANDOFF_FL",
+        "KAIROS_HEATSINK_STANDOFF_FR",
+        "KAIROS_HEATSINK_STANDOFF_RL",
+        "KAIROS_HEATSINK_STANDOFF_RR",
+        "KAIROS_HEATSINK_THERMAL_PAD"
+      ]
+    },
+    {
+      "order": 4,
+      "group": "INTERNAL_CABLES",
+      "label": "Internal Cables",
+      "startProgress": 0.32,
+      "endProgress": 0.56,
+      "easing": "cubicInOut",
+      "objectCount": 15,
+      "objects": [
+        "KAIROS_AUX_CABLE_01",
+        "KAIROS_AUX_CABLE_02",
+        "KAIROS_AUX_CONN_01_END",
+        "KAIROS_AUX_CONN_01_PCB",
+        "KAIROS_AUX_CONN_02_END",
+        "KAIROS_AUX_CONN_02_PCB",
+        "KAIROS_FPC_CABLE_LEFT",
+        "KAIROS_FPC_CABLE_RIGHT",
+        "KAIROS_FPC_CONN_LEFT_END",
+        "KAIROS_FPC_CONN_LEFT_START",
+        "KAIROS_FPC_CONN_RIGHT_END",
+        "KAIROS_FPC_CONN_RIGHT_START",
+        "KAIROS_POWER_CABLE",
+        "KAIROS_POWER_CONN_END",
+        "KAIROS_POWER_CONN_PCB"
+      ]
+    },
+    {
+      "order": 5,
+      "group": "PCB_ASSEMBLY",
+      "label": "PCB Assembly",
+      "startProgress": 0.42,
+      "endProgress": 0.68,
+      "easing": "cubicInOut",
+      "objectCount": 29,
+      "objects": [
+        "KAIROS_CONN_DC_BARREL",
+        "KAIROS_CONN_FPC_LEFT",
+        "KAIROS_CONN_FPC_RIGHT",
+        "KAIROS_CONN_GPIO_HEADER",
+        "KAIROS_CONN_HDMI",
+        "KAIROS_CONN_HDR_AUX_1",
+        "KAIROS_CONN_HDR_AUX_2",
+        "KAIROS_CONN_JST_1",
+        "KAIROS_CONN_JST_2",
+        "KAIROS_CONN_RJ45",
+        "KAIROS_CONN_SMA_1",
+        "KAIROS_CONN_SMA_2",
+        "KAIROS_CONN_USB_A_DUAL_1",
+        "KAIROS_CONN_USB_A_DUAL_2",
+        "KAIROS_CONN_USB_C",
+        "KAIROS_IC_DRAM_1",
+        "KAIROS_IC_DRAM_2",
+        "KAIROS_IC_EMMC_STORAGE",
+        "KAIROS_IC_ETH_PHY",
+        "KAIROS_IC_HDMI_BRIDGE",
+        "KAIROS_IC_PMIC_MAIN",
+        "KAIROS_IC_SOC_PROCESSOR",
+        "KAIROS_IC_USB_CONTROLLER",
+        "KAIROS_MAIN_PCB",
+        "KAIROS_MOD_NFC_MODULE",
+        "KAIROS_MOD_RF_SHIELD_LARGE",
+        "KAIROS_MOD_RF_SHIELD_SMALL",
+        "KAIROS_PWR_INDUCTOR_1",
+        "KAIROS_PWR_INDUCTOR_2"
+      ]
+    },
+    {
+      "order": 6,
+      "group": "WIRELESS_ASSEMBLY",
+      "label": "Wireless Assembly",
+      "startProgress": 0.54,
+      "endProgress": 0.78,
+      "easing": "cubicInOut",
+      "objectCount": 6,
+      "objects": [
+        "KAIROS_WIFI_ADHESIVE_PAD_01",
+        "KAIROS_WIFI_ADHESIVE_PAD_02",
+        "KAIROS_WIFI_ANTENNA_01",
+        "KAIROS_WIFI_ANTENNA_02",
+        "KAIROS_WIFI_UFL_01",
+        "KAIROS_WIFI_UFL_02"
+      ]
+    },
+    {
+      "order": 7,
+      "group": "REAR_IO_ASSEMBLY",
+      "label": "Rear I/O Assembly",
+      "startProgress": 0.64,
+      "endProgress": 0.86,
+      "easing": "cubicInOut",
+      "objectCount": 8,
+      "objects": [
+        "KAIROS_IO_BRACKET",
+        "KAIROS_IO_DC",
+        "KAIROS_IO_FASTENERS",
+        "KAIROS_IO_HDMI",
+        "KAIROS_IO_RJ45",
+        "KAIROS_IO_USB_A_01",
+        "KAIROS_IO_USB_A_02",
+        "KAIROS_IO_USB_C"
+      ]
+    },
+    {
+      "order": 8,
+      "group": "BOTTOM_PANEL",
+      "label": "Bottom Panel",
+      "startProgress": 0.72,
+      "endProgress": 0.92,
+      "easing": "cubicInOut",
+      "objectCount": 1,
+      "objects": [
+        "KAIROS_BOTTOM_PANEL"
+      ]
+    },
+    {
+      "order": 9,
+      "group": "RUBBER_FEET",
+      "label": "Rubber Feet",
+      "startProgress": 0.73,
+      "endProgress": 1.0,
+      "easing": "cubicInOut",
+      "objectCount": 4,
+      "objects": [
+        "KAIROS_RUBBER_FOOT_FL",
+        "KAIROS_RUBBER_FOOT_FR",
+        "KAIROS_RUBBER_FOOT_RL",
+        "KAIROS_RUBBER_FOOT_RR"
+      ]
+    },
+    {
+      "order": 0,
+      "group": "MAIN_ENCLOSURE",
+      "label": "Main Enclosure (Anchor)",
+      "startProgress": 0.0,
+      "endProgress": 1.0,
+      "easing": "linear",
+      "objectCount": 1,
+      "objects": [
+        "KAIROS_MAIN_ENCLOSURE"
+      ]
+    }
+  ],
+  "components": [
+    {
+      "name": "KAIROS_BOTTOM_SCREW_FL",
+      "group": "FASTENERS",
+      "order": 1,
+      "animationIndex": 0,
+      "timing": {
+        "startProgress": 0.0,
+        "endProgress": 0.2,
+        "easing": "cubicInOut"
+      },
+      "blenderZUp": {
+        "assembled": {
+          "locationM": [
+            -0.0315,
+            -0.0475,
+            -0.0032
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "locationM": [
+            -0.0315,
+            -0.0475,
+            -0.0482
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "offsetMm": [
+            0.0,
+            0.0,
+            -45.0
+          ]
+        }
+      },
+      "gltfYUp": {
+        "assembled": {
+          "position": [
+            -0.0315,
+            -0.0032,
+            0.0475
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "position": [
+            -0.0315,
+            -0.0482,
+            0.0475
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "glbVerification": {
+        "positionErrorMm": 8e-07,
+        "rotationErrorDeg": 0.0,
+        "scaleError": 0.0,
+        "withinTolerance": true
+      }
+    },
+    {
+      "name": "KAIROS_BOTTOM_SCREW_FR",
+      "group": "FASTENERS",
+      "order": 1,
+      "animationIndex": 1,
+      "timing": {
+        "startProgress": 0.0,
+        "endProgress": 0.2,
+        "easing": "cubicInOut"
+      },
+      "blenderZUp": {
+        "assembled": {
+          "locationM": [
+            0.0315,
+            -0.0475,
+            -0.0032
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "locationM": [
+            0.0315,
+            -0.0475,
+            -0.0482
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "offsetMm": [
+            0.0,
+            0.0,
+            -45.0
+          ]
+        }
+      },
+      "gltfYUp": {
+        "assembled": {
+          "position": [
+            0.0315,
+            -0.0032,
+            0.0475
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "position": [
+            0.0315,
+            -0.0482,
+            0.0475
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "glbVerification": {
+        "positionErrorMm": 8e-07,
+        "rotationErrorDeg": 0.0,
+        "scaleError": 0.0,
+        "withinTolerance": true
+      }
+    },
+    {
+      "name": "KAIROS_BOTTOM_SCREW_RL",
+      "group": "FASTENERS",
+      "order": 1,
+      "animationIndex": 2,
+      "timing": {
+        "startProgress": 0.0,
+        "endProgress": 0.2,
+        "easing": "cubicInOut"
+      },
+      "blenderZUp": {
+        "assembled": {
+          "locationM": [
+            -0.0315,
+            0.0475,
+            -0.0032
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "locationM": [
+            -0.0315,
+            0.0475,
+            -0.0482
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "offsetMm": [
+            0.0,
+            0.0,
+            -45.0
+          ]
+        }
+      },
+      "gltfYUp": {
+        "assembled": {
+          "position": [
+            -0.0315,
+            -0.0032,
+            -0.0475
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "position": [
+            -0.0315,
+            -0.0482,
+            -0.0475
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "glbVerification": {
+        "positionErrorMm": 8e-07,
+        "rotationErrorDeg": 0.0,
+        "scaleError": 0.0,
+        "withinTolerance": true
+      }
+    },
+    {
+      "name": "KAIROS_BOTTOM_SCREW_RR",
+      "group": "FASTENERS",
+      "order": 1,
+      "animationIndex": 3,
+      "timing": {
+        "startProgress": 0.0,
+        "endProgress": 0.2,
+        "easing": "cubicInOut"
+      },
+      "blenderZUp": {
+        "assembled": {
+          "locationM": [
+            0.0315,
+            0.0475,
+            -0.0032
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "locationM": [
+            0.0315,
+            0.0475,
+            -0.0482
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "offsetMm": [
+            0.0,
+            0.0,
+            -45.0
+          ]
+        }
+      },
+      "gltfYUp": {
+        "assembled": {
+          "position": [
+            0.0315,
+            -0.0032,
+            -0.0475
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "position": [
+            0.0315,
+            -0.0482,
+            -0.0475
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "glbVerification": {
+        "positionErrorMm": 8e-07,
+        "rotationErrorDeg": 0.0,
+        "scaleError": 0.0,
+        "withinTolerance": true
+      }
+    },
+    {
+      "name": "KAIROS_PCB_SCREW_FL",
+      "group": "FASTENERS",
+      "order": 1,
+      "animationIndex": 4,
+      "timing": {
+        "startProgress": 0.14,
+        "endProgress": 0.34,
+        "easing": "cubicInOut"
+      },
+      "blenderZUp": {
+        "assembled": {
+          "locationM": [
+            -0.038,
+            -0.038,
+            0.0107
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "locationM": [
+            -0.038,
+            -0.038,
+            0.0587
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "offsetMm": [
+            0.0,
+            0.0,
+            48.0
+          ]
+        }
+      },
+      "gltfYUp": {
+        "assembled": {
+          "position": [
+            -0.038,
+            0.0107,
+            0.038
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "position": [
+            -0.038,
+            0.0587,
+            0.038
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "glbVerification": {
+        "positionErrorMm": 1.8e-06,
+        "rotationErrorDeg": 0.0,
+        "scaleError": 0.0,
+        "withinTolerance": true
+      }
+    },
+    {
+      "name": "KAIROS_PCB_SCREW_FR",
+      "group": "FASTENERS",
+      "order": 1,
+      "animationIndex": 5,
+      "timing": {
+        "startProgress": 0.14,
+        "endProgress": 0.34,
+        "easing": "cubicInOut"
+      },
+      "blenderZUp": {
+        "assembled": {
+          "locationM": [
+            0.038,
+            -0.038,
+            0.0107
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "locationM": [
+            0.038,
+            -0.038,
+            0.0587
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "offsetMm": [
+            0.0,
+            0.0,
+            48.0
+          ]
+        }
+      },
+      "gltfYUp": {
+        "assembled": {
+          "position": [
+            0.038,
+            0.0107,
+            0.038
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "position": [
+            0.038,
+            0.0587,
+            0.038
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "glbVerification": {
+        "positionErrorMm": 1.8e-06,
+        "rotationErrorDeg": 0.0,
+        "scaleError": 0.0,
+        "withinTolerance": true
+      }
+    },
+    {
+      "name": "KAIROS_PCB_SCREW_RL",
+      "group": "FASTENERS",
+      "order": 1,
+      "animationIndex": 6,
+      "timing": {
+        "startProgress": 0.14,
+        "endProgress": 0.34,
+        "easing": "cubicInOut"
+      },
+      "blenderZUp": {
+        "assembled": {
+          "locationM": [
+            -0.038,
+            0.038,
+            0.0107
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "locationM": [
+            -0.038,
+            0.038,
+            0.0587
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "offsetMm": [
+            0.0,
+            0.0,
+            48.0
+          ]
+        }
+      },
+      "gltfYUp": {
+        "assembled": {
+          "position": [
+            -0.038,
+            0.0107,
+            -0.038
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "position": [
+            -0.038,
+            0.0587,
+            -0.038
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "glbVerification": {
+        "positionErrorMm": 1.8e-06,
+        "rotationErrorDeg": 0.0,
+        "scaleError": 0.0,
+        "withinTolerance": true
+      }
+    },
+    {
+      "name": "KAIROS_PCB_SCREW_RR",
+      "group": "FASTENERS",
+      "order": 1,
+      "animationIndex": 7,
+      "timing": {
+        "startProgress": 0.14,
+        "endProgress": 0.34,
+        "easing": "cubicInOut"
+      },
+      "blenderZUp": {
+        "assembled": {
+          "locationM": [
+            0.038,
+            0.038,
+            0.0107
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "locationM": [
+            0.038,
+            0.038,
+            0.0587
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "offsetMm": [
+            0.0,
+            0.0,
+            48.0
+          ]
+        }
+      },
+      "gltfYUp": {
+        "assembled": {
+          "position": [
+            0.038,
+            0.0107,
+            -0.038
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "position": [
+            0.038,
+            0.0587,
+            -0.038
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "glbVerification": {
+        "positionErrorMm": 1.8e-06,
+        "rotationErrorDeg": 0.0,
+        "scaleError": 0.0,
+        "withinTolerance": true
+      }
+    },
+    {
+      "name": "KAIROS_TOP_SCREW_FL",
+      "group": "FASTENERS",
+      "order": 1,
+      "animationIndex": 8,
+      "timing": {
+        "startProgress": 0.0,
+        "endProgress": 0.2,
+        "easing": "cubicInOut"
+      },
+      "blenderZUp": {
+        "assembled": {
+          "locationM": [
+            -0.0485,
+            -0.0485,
+            0.0458
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "locationM": [
+            -0.0485,
+            -0.0485,
+            0.1558
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "offsetMm": [
+            0.0,
+            0.0,
+            110.0
+          ]
+        }
+      },
+      "gltfYUp": {
+        "assembled": {
+          "position": [
+            -0.0485,
+            0.0458,
+            0.0485
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "position": [
+            -0.0485,
+            0.1558,
+            0.0485
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "glbVerification": {
+        "positionErrorMm": 2.1e-06,
+        "rotationErrorDeg": 0.0,
+        "scaleError": 0.0,
+        "withinTolerance": true
+      }
+    },
+    {
+      "name": "KAIROS_TOP_SCREW_FR",
+      "group": "FASTENERS",
+      "order": 1,
+      "animationIndex": 9,
+      "timing": {
+        "startProgress": 0.0,
+        "endProgress": 0.2,
+        "easing": "cubicInOut"
+      },
+      "blenderZUp": {
+        "assembled": {
+          "locationM": [
+            0.0485,
+            -0.0485,
+            0.0458
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "locationM": [
+            0.0485,
+            -0.0485,
+            0.1558
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "offsetMm": [
+            0.0,
+            0.0,
+            110.0
+          ]
+        }
+      },
+      "gltfYUp": {
+        "assembled": {
+          "position": [
+            0.0485,
+            0.0458,
+            0.0485
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "position": [
+            0.0485,
+            0.1558,
+            0.0485
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "glbVerification": {
+        "positionErrorMm": 2.1e-06,
+        "rotationErrorDeg": 0.0,
+        "scaleError": 0.0,
+        "withinTolerance": true
+      }
+    },
+    {
+      "name": "KAIROS_TOP_SCREW_RL",
+      "group": "FASTENERS",
+      "order": 1,
+      "animationIndex": 10,
+      "timing": {
+        "startProgress": 0.0,
+        "endProgress": 0.2,
+        "easing": "cubicInOut"
+      },
+      "blenderZUp": {
+        "assembled": {
+          "locationM": [
+            -0.0485,
+            0.0485,
+            0.0458
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "locationM": [
+            -0.0485,
+            0.0485,
+            0.1558
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "offsetMm": [
+            0.0,
+            0.0,
+            110.0
+          ]
+        }
+      },
+      "gltfYUp": {
+        "assembled": {
+          "position": [
+            -0.0485,
+            0.0458,
+            -0.0485
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "position": [
+            -0.0485,
+            0.1558,
+            -0.0485
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "glbVerification": {
+        "positionErrorMm": 2.1e-06,
+        "rotationErrorDeg": 0.0,
+        "scaleError": 0.0,
+        "withinTolerance": true
+      }
+    },
+    {
+      "name": "KAIROS_TOP_SCREW_RR",
+      "group": "FASTENERS",
+      "order": 1,
+      "animationIndex": 11,
+      "timing": {
+        "startProgress": 0.0,
+        "endProgress": 0.2,
+        "easing": "cubicInOut"
+      },
+      "blenderZUp": {
+        "assembled": {
+          "locationM": [
+            0.0485,
+            0.0485,
+            0.0458
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "locationM": [
+            0.0485,
+            0.0485,
+            0.1558
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "offsetMm": [
+            0.0,
+            0.0,
+            110.0
+          ]
+        }
+      },
+      "gltfYUp": {
+        "assembled": {
+          "position": [
+            0.0485,
+            0.0458,
+            -0.0485
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "position": [
+            0.0485,
+            0.1558,
+            -0.0485
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "glbVerification": {
+        "positionErrorMm": 2.1e-06,
+        "rotationErrorDeg": 0.0,
+        "scaleError": 0.0,
+        "withinTolerance": true
+      }
+    },
+    {
+      "name": "KAIROS_TOP_COVER",
+      "group": "TOP_COVER",
+      "order": 2,
+      "animationIndex": 12,
+      "timing": {
+        "startProgress": 0.1,
+        "endProgress": 0.34,
+        "easing": "cubicInOut"
+      },
+      "blenderZUp": {
+        "assembled": {
+          "locationM": [
+            0.0,
+            0.0,
+            0.04205
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "locationM": [
+            0.0,
+            0.0,
+            0.13405
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "offsetMm": [
+            0.0,
+            0.0,
+            92.0
+          ]
+        }
+      },
+      "gltfYUp": {
+        "assembled": {
+          "position": [
+            0.0,
+            0.04205,
+            -0.0
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "position": [
+            0.0,
+            0.13405,
+            -0.0
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "glbVerification": {
+        "positionErrorMm": 3e-07,
+        "rotationErrorDeg": 0.0,
+        "scaleError": 0.0,
+        "withinTolerance": true
+      }
+    },
+    {
+      "name": "KAIROS_COOLING_HEATSINK",
+      "group": "COOLING_ASSEMBLY",
+      "order": 3,
+      "animationIndex": 13,
+      "timing": {
+        "startProgress": 0.22,
+        "endProgress": 0.48,
+        "easing": "cubicInOut"
+      },
+      "blenderZUp": {
+        "assembled": {
+          "locationM": [
+            -0.001,
+            0.0035,
+            0.0143
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "locationM": [
+            -0.001,
+            0.0035,
+            0.0883
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "offsetMm": [
+            0.0,
+            0.0,
+            74.0
+          ]
+        }
+      },
+      "gltfYUp": {
+        "assembled": {
+          "position": [
+            -0.001,
+            0.0143,
+            -0.0035
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "position": [
+            -0.001,
+            0.0883,
+            -0.0035
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "glbVerification": {
+        "positionErrorMm": 1e-07,
+        "rotationErrorDeg": 0.0,
+        "scaleError": 0.0,
+        "withinTolerance": true
+      }
+    },
+    {
+      "name": "KAIROS_HEATSINK_CONTACT_BLOCK",
+      "group": "COOLING_ASSEMBLY",
+      "order": 3,
+      "animationIndex": 14,
+      "timing": {
+        "startProgress": 0.22,
+        "endProgress": 0.48,
+        "easing": "cubicInOut"
+      },
+      "blenderZUp": {
+        "assembled": {
+          "locationM": [
+            0.0005,
+            0.0035,
+            0.0133
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "locationM": [
+            0.0005,
+            0.0035,
+            0.0873
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "offsetMm": [
+            0.0,
+            0.0,
+            74.0
+          ]
+        }
+      },
+      "gltfYUp": {
+        "assembled": {
+          "position": [
+            0.0005,
+            0.0133,
+            -0.0035
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "position": [
+            0.0005,
+            0.0873,
+            -0.0035
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "glbVerification": {
+        "positionErrorMm": 3e-07,
+        "rotationErrorDeg": 0.0,
+        "scaleError": 0.0,
+        "withinTolerance": true
+      }
+    },
+    {
+      "name": "KAIROS_HEATSINK_FINS",
+      "group": "COOLING_ASSEMBLY",
+      "order": 3,
+      "animationIndex": 15,
+      "timing": {
+        "startProgress": 0.22,
+        "endProgress": 0.48,
+        "easing": "cubicInOut"
+      },
+      "blenderZUp": {
+        "assembled": {
+          "locationM": [
+            -0.001,
+            0.0035,
+            0.01755
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "locationM": [
+            -0.001,
+            0.0035,
+            0.09155
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "offsetMm": [
+            0.0,
+            0.0,
+            74.0
+          ]
+        }
+      },
+      "gltfYUp": {
+        "assembled": {
+          "position": [
+            -0.001,
+            0.01755,
+            -0.0035
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "position": [
+            -0.001,
+            0.09155,
+            -0.0035
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "glbVerification": {
+        "positionErrorMm": 9e-07,
+        "rotationErrorDeg": 0.0,
+        "scaleError": 0.0,
+        "withinTolerance": true
+      }
+    },
+    {
+      "name": "KAIROS_HEATSINK_SCREW_FL",
+      "group": "COOLING_ASSEMBLY",
+      "order": 3,
+      "animationIndex": 16,
+      "timing": {
+        "startProgress": 0.22,
+        "endProgress": 0.48,
+        "easing": "cubicInOut"
+      },
+      "blenderZUp": {
+        "assembled": {
+          "locationM": [
+            -0.0125,
+            -0.011,
+            0.01755
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "locationM": [
+            -0.0125,
+            -0.011,
+            0.09155
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "offsetMm": [
+            0.0,
+            0.0,
+            74.0
+          ]
+        }
+      },
+      "gltfYUp": {
+        "assembled": {
+          "position": [
+            -0.0125,
+            0.01755,
+            0.011
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "position": [
+            -0.0125,
+            0.09155,
+            0.011
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "glbVerification": {
+        "positionErrorMm": 9e-07,
+        "rotationErrorDeg": 0.0,
+        "scaleError": 0.0,
+        "withinTolerance": true
+      }
+    },
+    {
+      "name": "KAIROS_HEATSINK_SCREW_FR",
+      "group": "COOLING_ASSEMBLY",
+      "order": 3,
+      "animationIndex": 17,
+      "timing": {
+        "startProgress": 0.22,
+        "endProgress": 0.48,
+        "easing": "cubicInOut"
+      },
+      "blenderZUp": {
+        "assembled": {
+          "locationM": [
+            0.0105,
+            -0.011,
+            0.01755
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "locationM": [
+            0.0105,
+            -0.011,
+            0.09155
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "offsetMm": [
+            0.0,
+            0.0,
+            74.0
+          ]
+        }
+      },
+      "gltfYUp": {
+        "assembled": {
+          "position": [
+            0.0105,
+            0.01755,
+            0.011
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "position": [
+            0.0105,
+            0.09155,
+            0.011
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "glbVerification": {
+        "positionErrorMm": 9e-07,
+        "rotationErrorDeg": 0.0,
+        "scaleError": 0.0,
+        "withinTolerance": true
+      }
+    },
+    {
+      "name": "KAIROS_HEATSINK_SCREW_RL",
+      "group": "COOLING_ASSEMBLY",
+      "order": 3,
+      "animationIndex": 18,
+      "timing": {
+        "startProgress": 0.22,
+        "endProgress": 0.48,
+        "easing": "cubicInOut"
+      },
+      "blenderZUp": {
+        "assembled": {
+          "locationM": [
+            -0.0125,
+            0.018,
+            0.01755
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "locationM": [
+            -0.0125,
+            0.018,
+            0.09155
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "offsetMm": [
+            0.0,
+            0.0,
+            74.0
+          ]
+        }
+      },
+      "gltfYUp": {
+        "assembled": {
+          "position": [
+            -0.0125,
+            0.01755,
+            -0.018
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "position": [
+            -0.0125,
+            0.09155,
+            -0.018
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "glbVerification": {
+        "positionErrorMm": 1.2e-06,
+        "rotationErrorDeg": 0.0,
+        "scaleError": 0.0,
+        "withinTolerance": true
+      }
+    },
+    {
+      "name": "KAIROS_HEATSINK_SCREW_RR",
+      "group": "COOLING_ASSEMBLY",
+      "order": 3,
+      "animationIndex": 19,
+      "timing": {
+        "startProgress": 0.22,
+        "endProgress": 0.48,
+        "easing": "cubicInOut"
+      },
+      "blenderZUp": {
+        "assembled": {
+          "locationM": [
+            0.0105,
+            0.018,
+            0.01755
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "locationM": [
+            0.0105,
+            0.018,
+            0.09155
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "offsetMm": [
+            0.0,
+            0.0,
+            74.0
+          ]
+        }
+      },
+      "gltfYUp": {
+        "assembled": {
+          "position": [
+            0.0105,
+            0.01755,
+            -0.018
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "position": [
+            0.0105,
+            0.09155,
+            -0.018
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "glbVerification": {
+        "positionErrorMm": 1.2e-06,
+        "rotationErrorDeg": 0.0,
+        "scaleError": 0.0,
+        "withinTolerance": true
+      }
+    },
+    {
+      "name": "KAIROS_HEATSINK_STANDOFF_FL",
+      "group": "COOLING_ASSEMBLY",
+      "order": 3,
+      "animationIndex": 20,
+      "timing": {
+        "startProgress": 0.22,
+        "endProgress": 0.48,
+        "easing": "cubicInOut"
+      },
+      "blenderZUp": {
+        "assembled": {
+          "locationM": [
+            -0.0125,
+            -0.011,
+            0.0107
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "locationM": [
+            -0.0125,
+            -0.011,
+            0.0847
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "offsetMm": [
+            0.0,
+            0.0,
+            74.0
+          ]
+        }
+      },
+      "gltfYUp": {
+        "assembled": {
+          "position": [
+            -0.0125,
+            0.0107,
+            0.011
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "position": [
+            -0.0125,
+            0.0847,
+            0.011
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "glbVerification": {
+        "positionErrorMm": 5e-07,
+        "rotationErrorDeg": 0.0,
+        "scaleError": 0.0,
+        "withinTolerance": true
+      }
+    },
+    {
+      "name": "KAIROS_HEATSINK_STANDOFF_FR",
+      "group": "COOLING_ASSEMBLY",
+      "order": 3,
+      "animationIndex": 21,
+      "timing": {
+        "startProgress": 0.22,
+        "endProgress": 0.48,
+        "easing": "cubicInOut"
+      },
+      "blenderZUp": {
+        "assembled": {
+          "locationM": [
+            0.0105,
+            -0.011,
+            0.0107
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "locationM": [
+            0.0105,
+            -0.011,
+            0.0847
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "offsetMm": [
+            0.0,
+            0.0,
+            74.0
+          ]
+        }
+      },
+      "gltfYUp": {
+        "assembled": {
+          "position": [
+            0.0105,
+            0.0107,
+            0.011
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "position": [
+            0.0105,
+            0.0847,
+            0.011
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "glbVerification": {
+        "positionErrorMm": 5e-07,
+        "rotationErrorDeg": 0.0,
+        "scaleError": 0.0,
+        "withinTolerance": true
+      }
+    },
+    {
+      "name": "KAIROS_HEATSINK_STANDOFF_RL",
+      "group": "COOLING_ASSEMBLY",
+      "order": 3,
+      "animationIndex": 22,
+      "timing": {
+        "startProgress": 0.22,
+        "endProgress": 0.48,
+        "easing": "cubicInOut"
+      },
+      "blenderZUp": {
+        "assembled": {
+          "locationM": [
+            -0.0125,
+            0.018,
+            0.0107
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "locationM": [
+            -0.0125,
+            0.018,
+            0.0847
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "offsetMm": [
+            0.0,
+            0.0,
+            74.0
+          ]
+        }
+      },
+      "gltfYUp": {
+        "assembled": {
+          "position": [
+            -0.0125,
+            0.0107,
+            -0.018
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "position": [
+            -0.0125,
+            0.0847,
+            -0.018
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "glbVerification": {
+        "positionErrorMm": 9e-07,
+        "rotationErrorDeg": 0.0,
+        "scaleError": 0.0,
+        "withinTolerance": true
+      }
+    },
+    {
+      "name": "KAIROS_HEATSINK_STANDOFF_RR",
+      "group": "COOLING_ASSEMBLY",
+      "order": 3,
+      "animationIndex": 23,
+      "timing": {
+        "startProgress": 0.22,
+        "endProgress": 0.48,
+        "easing": "cubicInOut"
+      },
+      "blenderZUp": {
+        "assembled": {
+          "locationM": [
+            0.0105,
+            0.018,
+            0.0107
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "locationM": [
+            0.0105,
+            0.018,
+            0.0847
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "offsetMm": [
+            0.0,
+            0.0,
+            74.0
+          ]
+        }
+      },
+      "gltfYUp": {
+        "assembled": {
+          "position": [
+            0.0105,
+            0.0107,
+            -0.018
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "position": [
+            0.0105,
+            0.0847,
+            -0.018
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "glbVerification": {
+        "positionErrorMm": 9e-07,
+        "rotationErrorDeg": 0.0,
+        "scaleError": 0.0,
+        "withinTolerance": true
+      }
+    },
+    {
+      "name": "KAIROS_HEATSINK_THERMAL_PAD",
+      "group": "COOLING_ASSEMBLY",
+      "order": 3,
+      "animationIndex": 24,
+      "timing": {
+        "startProgress": 0.22,
+        "endProgress": 0.48,
+        "easing": "cubicInOut"
+      },
+      "blenderZUp": {
+        "assembled": {
+          "locationM": [
+            0.0005,
+            0.0035,
+            0.0128
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "locationM": [
+            0.0005,
+            0.0035,
+            0.0868
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "offsetMm": [
+            0.0,
+            0.0,
+            74.0
+          ]
+        }
+      },
+      "gltfYUp": {
+        "assembled": {
+          "position": [
+            0.0005,
+            0.0128,
+            -0.0035
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "position": [
+            0.0005,
+            0.0868,
+            -0.0035
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "glbVerification": {
+        "positionErrorMm": 3e-07,
+        "rotationErrorDeg": 0.0,
+        "scaleError": 0.0,
+        "withinTolerance": true
+      }
+    },
+    {
+      "name": "KAIROS_AUX_CABLE_01",
+      "group": "INTERNAL_CABLES",
+      "order": 4,
+      "animationIndex": 25,
+      "timing": {
+        "startProgress": 0.32,
+        "endProgress": 0.56,
+        "easing": "cubicInOut"
+      },
+      "blenderZUp": {
+        "assembled": {
+          "locationM": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "locationM": [
+            0.0,
+            0.0,
+            0.056
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "offsetMm": [
+            0.0,
+            0.0,
+            56.0
+          ]
+        }
+      },
+      "gltfYUp": {
+        "assembled": {
+          "position": [
+            0.0,
+            0.0,
+            -0.0
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "position": [
+            0.0,
+            0.056,
+            -0.0
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "glbVerification": {
+        "positionErrorMm": 0.0,
+        "rotationErrorDeg": 0.0,
+        "scaleError": 0.0,
+        "withinTolerance": true
+      }
+    },
+    {
+      "name": "KAIROS_AUX_CABLE_02",
+      "group": "INTERNAL_CABLES",
+      "order": 4,
+      "animationIndex": 26,
+      "timing": {
+        "startProgress": 0.32,
+        "endProgress": 0.56,
+        "easing": "cubicInOut"
+      },
+      "blenderZUp": {
+        "assembled": {
+          "locationM": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "locationM": [
+            0.0,
+            0.0,
+            0.056
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "offsetMm": [
+            0.0,
+            0.0,
+            56.0
+          ]
+        }
+      },
+      "gltfYUp": {
+        "assembled": {
+          "position": [
+            0.0,
+            0.0,
+            -0.0
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "position": [
+            0.0,
+            0.056,
+            -0.0
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "glbVerification": {
+        "positionErrorMm": 0.0,
+        "rotationErrorDeg": 0.0,
+        "scaleError": 0.0,
+        "withinTolerance": true
+      }
+    },
+    {
+      "name": "KAIROS_AUX_CONN_01_END",
+      "group": "INTERNAL_CABLES",
+      "order": 4,
+      "animationIndex": 27,
+      "timing": {
+        "startProgress": 0.32,
+        "endProgress": 0.56,
+        "easing": "cubicInOut"
+      },
+      "blenderZUp": {
+        "assembled": {
+          "locationM": [
+            -0.016,
+            -0.0542,
+            0.012
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "locationM": [
+            -0.016,
+            -0.0542,
+            0.068
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "offsetMm": [
+            0.0,
+            0.0,
+            56.0
+          ]
+        }
+      },
+      "gltfYUp": {
+        "assembled": {
+          "position": [
+            -0.016,
+            0.012,
+            0.0542
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "position": [
+            -0.016,
+            0.068,
+            0.0542
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "glbVerification": {
+        "positionErrorMm": 1.3e-06,
+        "rotationErrorDeg": 0.0,
+        "scaleError": 0.0,
+        "withinTolerance": true
+      }
+    },
+    {
+      "name": "KAIROS_AUX_CONN_01_PCB",
+      "group": "INTERNAL_CABLES",
+      "order": 4,
+      "animationIndex": 28,
+      "timing": {
+        "startProgress": 0.32,
+        "endProgress": 0.56,
+        "easing": "cubicInOut"
+      },
+      "blenderZUp": {
+        "assembled": {
+          "locationM": [
+            -0.0305,
+            -0.0385,
+            0.01702
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "locationM": [
+            -0.0305,
+            -0.0385,
+            0.07302
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "offsetMm": [
+            0.0,
+            0.0,
+            56.0
+          ]
+        }
+      },
+      "gltfYUp": {
+        "assembled": {
+          "position": [
+            -0.0305,
+            0.01702,
+            0.0385
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "position": [
+            -0.0305,
+            0.07302,
+            0.0385
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "glbVerification": {
+        "positionErrorMm": 4e-07,
+        "rotationErrorDeg": 0.0,
+        "scaleError": 0.0,
+        "withinTolerance": true
+      }
+    },
+    {
+      "name": "KAIROS_AUX_CONN_02_END",
+      "group": "INTERNAL_CABLES",
+      "order": 4,
+      "animationIndex": 29,
+      "timing": {
+        "startProgress": 0.32,
+        "endProgress": 0.56,
+        "easing": "cubicInOut"
+      },
+      "blenderZUp": {
+        "assembled": {
+          "locationM": [
+            0.0495,
+            -0.018,
+            0.0152
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "locationM": [
+            0.0495,
+            -0.018,
+            0.0712
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "offsetMm": [
+            0.0,
+            0.0,
+            56.0
+          ]
+        }
+      },
+      "gltfYUp": {
+        "assembled": {
+          "position": [
+            0.0495,
+            0.0152,
+            0.018
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "position": [
+            0.0495,
+            0.0712,
+            0.018
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "glbVerification": {
+        "positionErrorMm": 9e-07,
+        "rotationErrorDeg": 0.0,
+        "scaleError": 0.0,
+        "withinTolerance": true
+      }
+    },
+    {
+      "name": "KAIROS_AUX_CONN_02_PCB",
+      "group": "INTERNAL_CABLES",
+      "order": 4,
+      "animationIndex": 30,
+      "timing": {
+        "startProgress": 0.32,
+        "endProgress": 0.56,
+        "easing": "cubicInOut"
+      },
+      "blenderZUp": {
+        "assembled": {
+          "locationM": [
+            0.01,
+            -0.0385,
+            0.01702
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "locationM": [
+            0.01,
+            -0.0385,
+            0.07302
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "offsetMm": [
+            0.0,
+            0.0,
+            56.0
+          ]
+        }
+      },
+      "gltfYUp": {
+        "assembled": {
+          "position": [
+            0.01,
+            0.01702,
+            0.0385
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "position": [
+            0.01,
+            0.07302,
+            0.0385
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "glbVerification": {
+        "positionErrorMm": 3e-07,
+        "rotationErrorDeg": 0.0,
+        "scaleError": 0.0,
+        "withinTolerance": true
+      }
+    },
+    {
+      "name": "KAIROS_FPC_CABLE_LEFT",
+      "group": "INTERNAL_CABLES",
+      "order": 4,
+      "animationIndex": 31,
+      "timing": {
+        "startProgress": 0.32,
+        "endProgress": 0.56,
+        "easing": "cubicInOut"
+      },
+      "blenderZUp": {
+        "assembled": {
+          "locationM": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "locationM": [
+            0.0,
+            0.0,
+            0.056
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "offsetMm": [
+            0.0,
+            0.0,
+            56.0
+          ]
+        }
+      },
+      "gltfYUp": {
+        "assembled": {
+          "position": [
+            0.0,
+            0.0,
+            -0.0
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "position": [
+            0.0,
+            0.056,
+            -0.0
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "glbVerification": {
+        "positionErrorMm": 0.0,
+        "rotationErrorDeg": 0.0,
+        "scaleError": 0.0,
+        "withinTolerance": true
+      }
+    },
+    {
+      "name": "KAIROS_FPC_CABLE_RIGHT",
+      "group": "INTERNAL_CABLES",
+      "order": 4,
+      "animationIndex": 32,
+      "timing": {
+        "startProgress": 0.32,
+        "endProgress": 0.56,
+        "easing": "cubicInOut"
+      },
+      "blenderZUp": {
+        "assembled": {
+          "locationM": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "locationM": [
+            0.0,
+            0.0,
+            0.056
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "offsetMm": [
+            0.0,
+            0.0,
+            56.0
+          ]
+        }
+      },
+      "gltfYUp": {
+        "assembled": {
+          "position": [
+            0.0,
+            0.0,
+            -0.0
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "position": [
+            0.0,
+            0.056,
+            -0.0
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "glbVerification": {
+        "positionErrorMm": 0.0,
+        "rotationErrorDeg": 0.0,
+        "scaleError": 0.0,
+        "withinTolerance": true
+      }
+    },
+    {
+      "name": "KAIROS_FPC_CONN_LEFT_END",
+      "group": "INTERNAL_CABLES",
+      "order": 4,
+      "animationIndex": 33,
+      "timing": {
+        "startProgress": 0.32,
+        "endProgress": 0.56,
+        "easing": "cubicInOut"
+      },
+      "blenderZUp": {
+        "assembled": {
+          "locationM": [
+            -0.0182,
+            0.002,
+            0.0052
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "locationM": [
+            -0.0182,
+            0.002,
+            0.0612
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "offsetMm": [
+            0.0,
+            0.0,
+            56.0
+          ]
+        }
+      },
+      "gltfYUp": {
+        "assembled": {
+          "position": [
+            -0.0182,
+            0.0052,
+            -0.002
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "position": [
+            -0.0182,
+            0.0612,
+            -0.002
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "glbVerification": {
+        "positionErrorMm": 8e-07,
+        "rotationErrorDeg": 0.0,
+        "scaleError": 0.0,
+        "withinTolerance": true
+      }
+    },
+    {
+      "name": "KAIROS_FPC_CONN_LEFT_START",
+      "group": "INTERNAL_CABLES",
+      "order": 4,
+      "animationIndex": 34,
+      "timing": {
+        "startProgress": 0.32,
+        "endProgress": 0.56,
+        "easing": "cubicInOut"
+      },
+      "blenderZUp": {
+        "assembled": {
+          "locationM": [
+            -0.04505,
+            0.002,
+            0.0121
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "locationM": [
+            -0.04505,
+            0.002,
+            0.0681
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "offsetMm": [
+            0.0,
+            0.0,
+            56.0
+          ]
+        }
+      },
+      "gltfYUp": {
+        "assembled": {
+          "position": [
+            -0.04505,
+            0.0121,
+            -0.002
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "position": [
+            -0.04505,
+            0.0681,
+            -0.002
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "glbVerification": {
+        "positionErrorMm": 1.1e-06,
+        "rotationErrorDeg": 0.0,
+        "scaleError": 0.0,
+        "withinTolerance": true
+      }
+    },
+    {
+      "name": "KAIROS_FPC_CONN_RIGHT_END",
+      "group": "INTERNAL_CABLES",
+      "order": 4,
+      "animationIndex": 35,
+      "timing": {
+        "startProgress": 0.32,
+        "endProgress": 0.56,
+        "easing": "cubicInOut"
+      },
+      "blenderZUp": {
+        "assembled": {
+          "locationM": [
+            0.0182,
+            0.002,
+            0.0052
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "locationM": [
+            0.0182,
+            0.002,
+            0.0612
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "offsetMm": [
+            0.0,
+            0.0,
+            56.0
+          ]
+        }
+      },
+      "gltfYUp": {
+        "assembled": {
+          "position": [
+            0.0182,
+            0.0052,
+            -0.002
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "position": [
+            0.0182,
+            0.0612,
+            -0.002
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "glbVerification": {
+        "positionErrorMm": 8e-07,
+        "rotationErrorDeg": 0.0,
+        "scaleError": 0.0,
+        "withinTolerance": true
+      }
+    },
+    {
+      "name": "KAIROS_FPC_CONN_RIGHT_START",
+      "group": "INTERNAL_CABLES",
+      "order": 4,
+      "animationIndex": 36,
+      "timing": {
+        "startProgress": 0.32,
+        "endProgress": 0.56,
+        "easing": "cubicInOut"
+      },
+      "blenderZUp": {
+        "assembled": {
+          "locationM": [
+            0.04505,
+            0.002,
+            0.0121
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "locationM": [
+            0.04505,
+            0.002,
+            0.0681
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "offsetMm": [
+            0.0,
+            0.0,
+            56.0
+          ]
+        }
+      },
+      "gltfYUp": {
+        "assembled": {
+          "position": [
+            0.04505,
+            0.0121,
+            -0.002
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "position": [
+            0.04505,
+            0.0681,
+            -0.002
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "glbVerification": {
+        "positionErrorMm": 1.1e-06,
+        "rotationErrorDeg": 0.0,
+        "scaleError": 0.0,
+        "withinTolerance": true
+      }
+    },
+    {
+      "name": "KAIROS_POWER_CABLE",
+      "group": "INTERNAL_CABLES",
+      "order": 4,
+      "animationIndex": 37,
+      "timing": {
+        "startProgress": 0.32,
+        "endProgress": 0.56,
+        "easing": "cubicInOut"
+      },
+      "blenderZUp": {
+        "assembled": {
+          "locationM": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "locationM": [
+            0.0,
+            0.0,
+            0.056
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "offsetMm": [
+            0.0,
+            0.0,
+            56.0
+          ]
+        }
+      },
+      "gltfYUp": {
+        "assembled": {
+          "position": [
+            0.0,
+            0.0,
+            -0.0
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "position": [
+            0.0,
+            0.056,
+            -0.0
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "glbVerification": {
+        "positionErrorMm": 0.0,
+        "rotationErrorDeg": 0.0,
+        "scaleError": 0.0,
+        "withinTolerance": true
+      }
+    },
+    {
+      "name": "KAIROS_POWER_CONN_END",
+      "group": "INTERNAL_CABLES",
+      "order": 4,
+      "animationIndex": 38,
+      "timing": {
+        "startProgress": 0.32,
+        "endProgress": 0.56,
+        "easing": "cubicInOut"
+      },
+      "blenderZUp": {
+        "assembled": {
+          "locationM": [
+            -0.025,
+            0.022,
+            0.0062
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "locationM": [
+            -0.025,
+            0.022,
+            0.0622
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "offsetMm": [
+            0.0,
+            0.0,
+            56.0
+          ]
+        }
+      },
+      "gltfYUp": {
+        "assembled": {
+          "position": [
+            -0.025,
+            0.0062,
+            -0.022
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "position": [
+            -0.025,
+            0.0622,
+            -0.022
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "glbVerification": {
+        "positionErrorMm": 4e-07,
+        "rotationErrorDeg": 0.0,
+        "scaleError": 0.0,
+        "withinTolerance": true
+      }
+    },
+    {
+      "name": "KAIROS_POWER_CONN_PCB",
+      "group": "INTERNAL_CABLES",
+      "order": 4,
+      "animationIndex": 39,
+      "timing": {
+        "startProgress": 0.32,
+        "endProgress": 0.56,
+        "easing": "cubicInOut"
+      },
+      "blenderZUp": {
+        "assembled": {
+          "locationM": [
+            -0.04515,
+            0.029,
+            0.01267
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "locationM": [
+            -0.04515,
+            0.029,
+            0.06867
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "offsetMm": [
+            0.0,
+            0.0,
+            56.0
+          ]
+        }
+      },
+      "gltfYUp": {
+        "assembled": {
+          "position": [
+            -0.04515,
+            0.01267,
+            -0.029
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "position": [
+            -0.04515,
+            0.06867,
+            -0.029
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "glbVerification": {
+        "positionErrorMm": 1e-06,
+        "rotationErrorDeg": 0.0,
+        "scaleError": 0.0,
+        "withinTolerance": true
+      }
+    },
+    {
+      "name": "KAIROS_CONN_DC_BARREL",
+      "group": "PCB_ASSEMBLY",
+      "order": 5,
+      "animationIndex": 40,
+      "timing": {
+        "startProgress": 0.42,
+        "endProgress": 0.68,
+        "easing": "cubicInOut"
+      },
+      "blenderZUp": {
+        "assembled": {
+          "locationM": [
+            0.04,
+            0.0432,
+            0.01072
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "locationM": [
+            0.04,
+            0.0432,
+            0.04572
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "offsetMm": [
+            0.0,
+            0.0,
+            35.0
+          ]
+        }
+      },
+      "gltfYUp": {
+        "assembled": {
+          "position": [
+            0.04,
+            0.01072,
+            -0.0432
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "position": [
+            0.04,
+            0.04572,
+            -0.0432
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "glbVerification": {
+        "positionErrorMm": 1.5e-06,
+        "rotationErrorDeg": 0.0,
+        "scaleError": 0.0,
+        "withinTolerance": true
+      }
+    },
+    {
+      "name": "KAIROS_CONN_FPC_LEFT",
+      "group": "PCB_ASSEMBLY",
+      "order": 5,
+      "animationIndex": 41,
+      "timing": {
+        "startProgress": 0.42,
+        "endProgress": 0.68,
+        "easing": "cubicInOut"
+      },
+      "blenderZUp": {
+        "assembled": {
+          "locationM": [
+            -0.041,
+            0.002,
+            0.01067
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "locationM": [
+            -0.041,
+            0.002,
+            0.04567
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "offsetMm": [
+            0.0,
+            0.0,
+            35.0
+          ]
+        }
+      },
+      "gltfYUp": {
+        "assembled": {
+          "position": [
+            -0.041,
+            0.01067,
+            -0.002
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "position": [
+            -0.041,
+            0.04567,
+            -0.002
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "glbVerification": {
+        "positionErrorMm": 1.2e-06,
+        "rotationErrorDeg": 0.0,
+        "scaleError": 0.0,
+        "withinTolerance": true
+      }
+    },
+    {
+      "name": "KAIROS_CONN_FPC_RIGHT",
+      "group": "PCB_ASSEMBLY",
+      "order": 5,
+      "animationIndex": 42,
+      "timing": {
+        "startProgress": 0.42,
+        "endProgress": 0.68,
+        "easing": "cubicInOut"
+      },
+      "blenderZUp": {
+        "assembled": {
+          "locationM": [
+            0.041,
+            0.002,
+            0.01067
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "locationM": [
+            0.041,
+            0.002,
+            0.04567
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "offsetMm": [
+            0.0,
+            0.0,
+            35.0
+          ]
+        }
+      },
+      "gltfYUp": {
+        "assembled": {
+          "position": [
+            0.041,
+            0.01067,
+            -0.002
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "position": [
+            0.041,
+            0.04567,
+            -0.002
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "glbVerification": {
+        "positionErrorMm": 1.2e-06,
+        "rotationErrorDeg": 0.0,
+        "scaleError": 0.0,
+        "withinTolerance": true
+      }
+    },
+    {
+      "name": "KAIROS_CONN_GPIO_HEADER",
+      "group": "PCB_ASSEMBLY",
+      "order": 5,
+      "animationIndex": 43,
+      "timing": {
+        "startProgress": 0.42,
+        "endProgress": 0.68,
+        "easing": "cubicInOut"
+      },
+      "blenderZUp": {
+        "assembled": {
+          "locationM": [
+            -0.0095,
+            -0.0395,
+            0.01067
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "locationM": [
+            -0.0095,
+            -0.0395,
+            0.04567
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "offsetMm": [
+            0.0,
+            0.0,
+            35.0
+          ]
+        }
+      },
+      "gltfYUp": {
+        "assembled": {
+          "position": [
+            -0.0095,
+            0.01067,
+            0.0395
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "position": [
+            -0.0095,
+            0.04567,
+            0.0395
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "glbVerification": {
+        "positionErrorMm": 1.9e-06,
+        "rotationErrorDeg": 0.0,
+        "scaleError": 0.0,
+        "withinTolerance": true
+      }
+    },
+    {
+      "name": "KAIROS_CONN_HDMI",
+      "group": "PCB_ASSEMBLY",
+      "order": 5,
+      "animationIndex": 44,
+      "timing": {
+        "startProgress": 0.42,
+        "endProgress": 0.68,
+        "easing": "cubicInOut"
+      },
+      "blenderZUp": {
+        "assembled": {
+          "locationM": [
+            0.0165,
+            0.046,
+            0.01072
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "locationM": [
+            0.0165,
+            0.046,
+            0.04572
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "offsetMm": [
+            0.0,
+            0.0,
+            35.0
+          ]
+        }
+      },
+      "gltfYUp": {
+        "assembled": {
+          "position": [
+            0.0165,
+            0.01072,
+            -0.046
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "position": [
+            0.0165,
+            0.04572,
+            -0.046
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "glbVerification": {
+        "positionErrorMm": 4e-07,
+        "rotationErrorDeg": 0.0,
+        "scaleError": 0.0,
+        "withinTolerance": true
+      }
+    },
+    {
+      "name": "KAIROS_CONN_HDR_AUX_1",
+      "group": "PCB_ASSEMBLY",
+      "order": 5,
+      "animationIndex": 45,
+      "timing": {
+        "startProgress": 0.42,
+        "endProgress": 0.68,
+        "easing": "cubicInOut"
+      },
+      "blenderZUp": {
+        "assembled": {
+          "locationM": [
+            -0.0305,
+            -0.0385,
+            0.01067
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "locationM": [
+            -0.0305,
+            -0.0385,
+            0.04567
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "offsetMm": [
+            0.0,
+            0.0,
+            35.0
+          ]
+        }
+      },
+      "gltfYUp": {
+        "assembled": {
+          "position": [
+            -0.0305,
+            0.01067,
+            0.0385
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "position": [
+            -0.0305,
+            0.04567,
+            0.0385
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "glbVerification": {
+        "positionErrorMm": 5e-07,
+        "rotationErrorDeg": 0.0,
+        "scaleError": 0.0,
+        "withinTolerance": true
+      }
+    },
+    {
+      "name": "KAIROS_CONN_HDR_AUX_2",
+      "group": "PCB_ASSEMBLY",
+      "order": 5,
+      "animationIndex": 46,
+      "timing": {
+        "startProgress": 0.42,
+        "endProgress": 0.68,
+        "easing": "cubicInOut"
+      },
+      "blenderZUp": {
+        "assembled": {
+          "locationM": [
+            0.01,
+            -0.0385,
+            0.01067
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "locationM": [
+            0.01,
+            -0.0385,
+            0.04567
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "offsetMm": [
+            0.0,
+            0.0,
+            35.0
+          ]
+        }
+      },
+      "gltfYUp": {
+        "assembled": {
+          "position": [
+            0.01,
+            0.01067,
+            0.0385
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "position": [
+            0.01,
+            0.04567,
+            0.0385
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "glbVerification": {
+        "positionErrorMm": 4e-07,
+        "rotationErrorDeg": 0.0,
+        "scaleError": 0.0,
+        "withinTolerance": true
+      }
+    },
+    {
+      "name": "KAIROS_CONN_JST_1",
+      "group": "PCB_ASSEMBLY",
+      "order": 5,
+      "animationIndex": 47,
+      "timing": {
+        "startProgress": 0.42,
+        "endProgress": 0.68,
+        "easing": "cubicInOut"
+      },
+      "blenderZUp": {
+        "assembled": {
+          "locationM": [
+            -0.0405,
+            0.018,
+            0.01067
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "locationM": [
+            -0.0405,
+            0.018,
+            0.04567
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "offsetMm": [
+            0.0,
+            0.0,
+            35.0
+          ]
+        }
+      },
+      "gltfYUp": {
+        "assembled": {
+          "position": [
+            -0.0405,
+            0.01067,
+            -0.018
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "position": [
+            -0.0405,
+            0.04567,
+            -0.018
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "glbVerification": {
+        "positionErrorMm": 8e-07,
+        "rotationErrorDeg": 0.0,
+        "scaleError": 0.0,
+        "withinTolerance": true
+      }
+    },
+    {
+      "name": "KAIROS_CONN_JST_2",
+      "group": "PCB_ASSEMBLY",
+      "order": 5,
+      "animationIndex": 48,
+      "timing": {
+        "startProgress": 0.42,
+        "endProgress": 0.68,
+        "easing": "cubicInOut"
+      },
+      "blenderZUp": {
+        "assembled": {
+          "locationM": [
+            -0.0405,
+            0.029,
+            0.01067
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "locationM": [
+            -0.0405,
+            0.029,
+            0.04567
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "offsetMm": [
+            0.0,
+            0.0,
+            35.0
+          ]
+        }
+      },
+      "gltfYUp": {
+        "assembled": {
+          "position": [
+            -0.0405,
+            0.01067,
+            -0.029
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "position": [
+            -0.0405,
+            0.04567,
+            -0.029
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "glbVerification": {
+        "positionErrorMm": 9e-07,
+        "rotationErrorDeg": 0.0,
+        "scaleError": 0.0,
+        "withinTolerance": true
+      }
+    },
+    {
+      "name": "KAIROS_CONN_RJ45",
+      "group": "PCB_ASSEMBLY",
+      "order": 5,
+      "animationIndex": 49,
+      "timing": {
+        "startProgress": 0.42,
+        "endProgress": 0.68,
+        "easing": "cubicInOut"
+      },
+      "blenderZUp": {
+        "assembled": {
+          "locationM": [
+            -0.0015,
+            0.0405,
+            0.01072
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "locationM": [
+            -0.0015,
+            0.0405,
+            0.04572
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "offsetMm": [
+            0.0,
+            0.0,
+            35.0
+          ]
+        }
+      },
+      "gltfYUp": {
+        "assembled": {
+          "position": [
+            -0.0015,
+            0.01072,
+            -0.0405
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "position": [
+            -0.0015,
+            0.04572,
+            -0.0405
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "glbVerification": {
+        "positionErrorMm": 4e-07,
+        "rotationErrorDeg": 0.0,
+        "scaleError": 0.0,
+        "withinTolerance": true
+      }
+    },
+    {
+      "name": "KAIROS_CONN_SMA_1",
+      "group": "PCB_ASSEMBLY",
+      "order": 5,
+      "animationIndex": 50,
+      "timing": {
+        "startProgress": 0.42,
+        "endProgress": 0.68,
+        "easing": "cubicInOut"
+      },
+      "blenderZUp": {
+        "assembled": {
+          "locationM": [
+            0.0195,
+            -0.0395,
+            0.01067
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "locationM": [
+            0.0195,
+            -0.0395,
+            0.04567
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "offsetMm": [
+            0.0,
+            0.0,
+            35.0
+          ]
+        }
+      },
+      "gltfYUp": {
+        "assembled": {
+          "position": [
+            0.0195,
+            0.01067,
+            0.0395
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "position": [
+            0.0195,
+            0.04567,
+            0.0395
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "glbVerification": {
+        "positionErrorMm": 1.9e-06,
+        "rotationErrorDeg": 0.0,
+        "scaleError": 0.0,
+        "withinTolerance": true
+      }
+    },
+    {
+      "name": "KAIROS_CONN_SMA_2",
+      "group": "PCB_ASSEMBLY",
+      "order": 5,
+      "animationIndex": 51,
+      "timing": {
+        "startProgress": 0.42,
+        "endProgress": 0.68,
+        "easing": "cubicInOut"
+      },
+      "blenderZUp": {
+        "assembled": {
+          "locationM": [
+            0.028,
+            -0.0395,
+            0.01067
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "locationM": [
+            0.028,
+            -0.0395,
+            0.04567
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "offsetMm": [
+            0.0,
+            0.0,
+            35.0
+          ]
+        }
+      },
+      "gltfYUp": {
+        "assembled": {
+          "position": [
+            0.028,
+            0.01067,
+            0.0395
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "position": [
+            0.028,
+            0.04567,
+            0.0395
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "glbVerification": {
+        "positionErrorMm": 2e-06,
+        "rotationErrorDeg": 0.0,
+        "scaleError": 0.0,
+        "withinTolerance": true
+      }
+    },
+    {
+      "name": "KAIROS_CONN_USB_A_DUAL_1",
+      "group": "PCB_ASSEMBLY",
+      "order": 5,
+      "animationIndex": 52,
+      "timing": {
+        "startProgress": 0.42,
+        "endProgress": 0.68,
+        "easing": "cubicInOut"
+      },
+      "blenderZUp": {
+        "assembled": {
+          "locationM": [
+            -0.0365,
+            0.0418,
+            0.01072
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "locationM": [
+            -0.0365,
+            0.0418,
+            0.04572
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "offsetMm": [
+            0.0,
+            0.0,
+            35.0
+          ]
+        }
+      },
+      "gltfYUp": {
+        "assembled": {
+          "position": [
+            -0.0365,
+            0.01072,
+            -0.0418
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "position": [
+            -0.0365,
+            0.04572,
+            -0.0418
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "glbVerification": {
+        "positionErrorMm": 7e-07,
+        "rotationErrorDeg": 0.0,
+        "scaleError": 0.0,
+        "withinTolerance": true
+      }
+    },
+    {
+      "name": "KAIROS_CONN_USB_A_DUAL_2",
+      "group": "PCB_ASSEMBLY",
+      "order": 5,
+      "animationIndex": 53,
+      "timing": {
+        "startProgress": 0.42,
+        "endProgress": 0.68,
+        "easing": "cubicInOut"
+      },
+      "blenderZUp": {
+        "assembled": {
+          "locationM": [
+            -0.0195,
+            0.0418,
+            0.01072
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "locationM": [
+            -0.0195,
+            0.0418,
+            0.04572
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "offsetMm": [
+            0.0,
+            0.0,
+            35.0
+          ]
+        }
+      },
+      "gltfYUp": {
+        "assembled": {
+          "position": [
+            -0.0195,
+            0.01072,
+            -0.0418
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "position": [
+            -0.0195,
+            0.04572,
+            -0.0418
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "glbVerification": {
+        "positionErrorMm": 6e-07,
+        "rotationErrorDeg": 0.0,
+        "scaleError": 0.0,
+        "withinTolerance": true
+      }
+    },
+    {
+      "name": "KAIROS_CONN_USB_C",
+      "group": "PCB_ASSEMBLY",
+      "order": 5,
+      "animationIndex": 54,
+      "timing": {
+        "startProgress": 0.42,
+        "endProgress": 0.68,
+        "easing": "cubicInOut"
+      },
+      "blenderZUp": {
+        "assembled": {
+          "locationM": [
+            0.03,
+            0.048,
+            0.01072
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "locationM": [
+            0.03,
+            0.048,
+            0.04572
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "offsetMm": [
+            0.0,
+            0.0,
+            35.0
+          ]
+        }
+      },
+      "gltfYUp": {
+        "assembled": {
+          "position": [
+            0.03,
+            0.01072,
+            -0.048
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "position": [
+            0.03,
+            0.04572,
+            -0.048
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "glbVerification": {
+        "positionErrorMm": 9e-07,
+        "rotationErrorDeg": 0.0,
+        "scaleError": 0.0,
+        "withinTolerance": true
+      }
+    },
+    {
+      "name": "KAIROS_IC_DRAM_1",
+      "group": "PCB_ASSEMBLY",
+      "order": 5,
+      "animationIndex": 55,
+      "timing": {
+        "startProgress": 0.42,
+        "endProgress": 0.68,
+        "easing": "cubicInOut"
+      },
+      "blenderZUp": {
+        "assembled": {
+          "locationM": [
+            -0.0165,
+            0.0085,
+            0.01067
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "locationM": [
+            -0.0165,
+            0.0085,
+            0.04567
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "offsetMm": [
+            0.0,
+            0.0,
+            35.0
+          ]
+        }
+      },
+      "gltfYUp": {
+        "assembled": {
+          "position": [
+            -0.0165,
+            0.01067,
+            -0.0085
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "position": [
+            -0.0165,
+            0.04567,
+            -0.0085
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "glbVerification": {
+        "positionErrorMm": 5e-07,
+        "rotationErrorDeg": 0.0,
+        "scaleError": 0.0,
+        "withinTolerance": true
+      }
+    },
+    {
+      "name": "KAIROS_IC_DRAM_2",
+      "group": "PCB_ASSEMBLY",
+      "order": 5,
+      "animationIndex": 56,
+      "timing": {
+        "startProgress": 0.42,
+        "endProgress": 0.68,
+        "easing": "cubicInOut"
+      },
+      "blenderZUp": {
+        "assembled": {
+          "locationM": [
+            -0.0165,
+            -0.0045,
+            0.01067
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "locationM": [
+            -0.0165,
+            -0.0045,
+            0.04567
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "offsetMm": [
+            0.0,
+            0.0,
+            35.0
+          ]
+        }
+      },
+      "gltfYUp": {
+        "assembled": {
+          "position": [
+            -0.0165,
+            0.01067,
+            0.0045
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "position": [
+            -0.0165,
+            0.04567,
+            0.0045
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "glbVerification": {
+        "positionErrorMm": 3e-07,
+        "rotationErrorDeg": 0.0,
+        "scaleError": 0.0,
+        "withinTolerance": true
+      }
+    },
+    {
+      "name": "KAIROS_IC_EMMC_STORAGE",
+      "group": "PCB_ASSEMBLY",
+      "order": 5,
+      "animationIndex": 57,
+      "timing": {
+        "startProgress": 0.42,
+        "endProgress": 0.68,
+        "easing": "cubicInOut"
+      },
+      "blenderZUp": {
+        "assembled": {
+          "locationM": [
+            0.0165,
+            -0.002,
+            0.01067
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "locationM": [
+            0.0165,
+            -0.002,
+            0.04567
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "offsetMm": [
+            0.0,
+            0.0,
+            35.0
+          ]
+        }
+      },
+      "gltfYUp": {
+        "assembled": {
+          "position": [
+            0.0165,
+            0.01067,
+            0.002
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "position": [
+            0.0165,
+            0.04567,
+            0.002
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "glbVerification": {
+        "positionErrorMm": 3e-07,
+        "rotationErrorDeg": 0.0,
+        "scaleError": 0.0,
+        "withinTolerance": true
+      }
+    },
+    {
+      "name": "KAIROS_IC_ETH_PHY",
+      "group": "PCB_ASSEMBLY",
+      "order": 5,
+      "animationIndex": 58,
+      "timing": {
+        "startProgress": 0.42,
+        "endProgress": 0.68,
+        "easing": "cubicInOut"
+      },
+      "blenderZUp": {
+        "assembled": {
+          "locationM": [
+            0.0015,
+            0.026,
+            0.01067
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "locationM": [
+            0.0015,
+            0.026,
+            0.04567
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "offsetMm": [
+            0.0,
+            0.0,
+            35.0
+          ]
+        }
+      },
+      "gltfYUp": {
+        "assembled": {
+          "position": [
+            0.0015,
+            0.01067,
+            -0.026
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "position": [
+            0.0015,
+            0.04567,
+            -0.026
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "glbVerification": {
+        "positionErrorMm": 6e-07,
+        "rotationErrorDeg": 0.0,
+        "scaleError": 0.0,
+        "withinTolerance": true
+      }
+    },
+    {
+      "name": "KAIROS_IC_HDMI_BRIDGE",
+      "group": "PCB_ASSEMBLY",
+      "order": 5,
+      "animationIndex": 59,
+      "timing": {
+        "startProgress": 0.42,
+        "endProgress": 0.68,
+        "easing": "cubicInOut"
+      },
+      "blenderZUp": {
+        "assembled": {
+          "locationM": [
+            0.017,
+            0.0315,
+            0.01067
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "locationM": [
+            0.017,
+            0.0315,
+            0.04567
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "offsetMm": [
+            0.0,
+            0.0,
+            35.0
+          ]
+        }
+      },
+      "gltfYUp": {
+        "assembled": {
+          "position": [
+            0.017,
+            0.01067,
+            -0.0315
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "position": [
+            0.017,
+            0.04567,
+            -0.0315
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "glbVerification": {
+        "positionErrorMm": 1.1e-06,
+        "rotationErrorDeg": 0.0,
+        "scaleError": 0.0,
+        "withinTolerance": true
+      }
+    },
+    {
+      "name": "KAIROS_IC_PMIC_MAIN",
+      "group": "PCB_ASSEMBLY",
+      "order": 5,
+      "animationIndex": 60,
+      "timing": {
+        "startProgress": 0.42,
+        "endProgress": 0.68,
+        "easing": "cubicInOut"
+      },
+      "blenderZUp": {
+        "assembled": {
+          "locationM": [
+            -0.0115,
+            0.024,
+            0.01067
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "locationM": [
+            -0.0115,
+            0.024,
+            0.04567
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "offsetMm": [
+            0.0,
+            0.0,
+            35.0
+          ]
+        }
+      },
+      "gltfYUp": {
+        "assembled": {
+          "position": [
+            -0.0115,
+            0.01067,
+            -0.024
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "position": [
+            -0.0115,
+            0.04567,
+            -0.024
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "glbVerification": {
+        "positionErrorMm": 3e-07,
+        "rotationErrorDeg": 0.0,
+        "scaleError": 0.0,
+        "withinTolerance": true
+      }
+    },
+    {
+      "name": "KAIROS_IC_SOC_PROCESSOR",
+      "group": "PCB_ASSEMBLY",
+      "order": 5,
+      "animationIndex": 61,
+      "timing": {
+        "startProgress": 0.42,
+        "endProgress": 0.68,
+        "easing": "cubicInOut"
+      },
+      "blenderZUp": {
+        "assembled": {
+          "locationM": [
+            0.0005,
+            0.0035,
+            0.01067
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "locationM": [
+            0.0005,
+            0.0035,
+            0.04567
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "offsetMm": [
+            0.0,
+            0.0,
+            35.0
+          ]
+        }
+      },
+      "gltfYUp": {
+        "assembled": {
+          "position": [
+            0.0005,
+            0.01067,
+            -0.0035
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "position": [
+            0.0005,
+            0.04567,
+            -0.0035
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "glbVerification": {
+        "positionErrorMm": 3e-07,
+        "rotationErrorDeg": 0.0,
+        "scaleError": 0.0,
+        "withinTolerance": true
+      }
+    },
+    {
+      "name": "KAIROS_IC_USB_CONTROLLER",
+      "group": "PCB_ASSEMBLY",
+      "order": 5,
+      "animationIndex": 62,
+      "timing": {
+        "startProgress": 0.42,
+        "endProgress": 0.68,
+        "easing": "cubicInOut"
+      },
+      "blenderZUp": {
+        "assembled": {
+          "locationM": [
+            -0.031,
+            0.0335,
+            0.01067
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "locationM": [
+            -0.031,
+            0.0335,
+            0.04567
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "offsetMm": [
+            0.0,
+            0.0,
+            35.0
+          ]
+        }
+      },
+      "gltfYUp": {
+        "assembled": {
+          "position": [
+            -0.031,
+            0.01067,
+            -0.0335
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "position": [
+            -0.031,
+            0.04567,
+            -0.0335
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "glbVerification": {
+        "positionErrorMm": 1e-06,
+        "rotationErrorDeg": 0.0,
+        "scaleError": 0.0,
+        "withinTolerance": true
+      }
+    },
+    {
+      "name": "KAIROS_MAIN_PCB",
+      "group": "PCB_ASSEMBLY",
+      "order": 5,
+      "animationIndex": 63,
+      "timing": {
+        "startProgress": 0.42,
+        "endProgress": 0.68,
+        "easing": "cubicInOut"
+      },
+      "blenderZUp": {
+        "assembled": {
+          "locationM": [
+            0.0,
+            0.0,
+            0.00905
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "locationM": [
+            0.0,
+            0.0,
+            0.04405
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "offsetMm": [
+            0.0,
+            0.0,
+            35.0
+          ]
+        }
+      },
+      "gltfYUp": {
+        "assembled": {
+          "position": [
+            0.0,
+            0.00905,
+            -0.0
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "position": [
+            0.0,
+            0.04405,
+            -0.0
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "glbVerification": {
+        "positionErrorMm": 5e-07,
+        "rotationErrorDeg": 0.0,
+        "scaleError": 0.0,
+        "withinTolerance": true
+      }
+    },
+    {
+      "name": "KAIROS_MOD_NFC_MODULE",
+      "group": "PCB_ASSEMBLY",
+      "order": 5,
+      "animationIndex": 64,
+      "timing": {
+        "startProgress": 0.42,
+        "endProgress": 0.68,
+        "easing": "cubicInOut"
+      },
+      "blenderZUp": {
+        "assembled": {
+          "locationM": [
+            0.0275,
+            0.0165,
+            0.01067
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "locationM": [
+            0.0275,
+            0.0165,
+            0.04567
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "offsetMm": [
+            0.0,
+            0.0,
+            35.0
+          ]
+        }
+      },
+      "gltfYUp": {
+        "assembled": {
+          "position": [
+            0.0275,
+            0.01067,
+            -0.0165
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "position": [
+            0.0275,
+            0.04567,
+            -0.0165
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "glbVerification": {
+        "positionErrorMm": 3e-07,
+        "rotationErrorDeg": 0.0,
+        "scaleError": 0.0,
+        "withinTolerance": true
+      }
+    },
+    {
+      "name": "KAIROS_MOD_RF_SHIELD_LARGE",
+      "group": "PCB_ASSEMBLY",
+      "order": 5,
+      "animationIndex": 65,
+      "timing": {
+        "startProgress": 0.42,
+        "endProgress": 0.68,
+        "easing": "cubicInOut"
+      },
+      "blenderZUp": {
+        "assembled": {
+          "locationM": [
+            0.0245,
+            -0.0225,
+            0.01067
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "locationM": [
+            0.0245,
+            -0.0225,
+            0.04567
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "offsetMm": [
+            0.0,
+            0.0,
+            35.0
+          ]
+        }
+      },
+      "gltfYUp": {
+        "assembled": {
+          "position": [
+            0.0245,
+            0.01067,
+            0.0225
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "position": [
+            0.0245,
+            0.04567,
+            0.0225
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "glbVerification": {
+        "positionErrorMm": 1.1e-06,
+        "rotationErrorDeg": 0.0,
+        "scaleError": 0.0,
+        "withinTolerance": true
+      }
+    },
+    {
+      "name": "KAIROS_MOD_RF_SHIELD_SMALL",
+      "group": "PCB_ASSEMBLY",
+      "order": 5,
+      "animationIndex": 66,
+      "timing": {
+        "startProgress": 0.42,
+        "endProgress": 0.68,
+        "easing": "cubicInOut"
+      },
+      "blenderZUp": {
+        "assembled": {
+          "locationM": [
+            -0.03,
+            -0.0175,
+            0.01067
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "locationM": [
+            -0.03,
+            -0.0175,
+            0.04567
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "offsetMm": [
+            0.0,
+            0.0,
+            35.0
+          ]
+        }
+      },
+      "gltfYUp": {
+        "assembled": {
+          "position": [
+            -0.03,
+            0.01067,
+            0.0175
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "position": [
+            -0.03,
+            0.04567,
+            0.0175
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "glbVerification": {
+        "positionErrorMm": 7e-07,
+        "rotationErrorDeg": 0.0,
+        "scaleError": 0.0,
+        "withinTolerance": true
+      }
+    },
+    {
+      "name": "KAIROS_PWR_INDUCTOR_1",
+      "group": "PCB_ASSEMBLY",
+      "order": 5,
+      "animationIndex": 67,
+      "timing": {
+        "startProgress": 0.42,
+        "endProgress": 0.68,
+        "easing": "cubicInOut"
+      },
+      "blenderZUp": {
+        "assembled": {
+          "locationM": [
+            -0.0225,
+            0.02,
+            0.01067
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "locationM": [
+            -0.0225,
+            0.02,
+            0.04567
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "offsetMm": [
+            0.0,
+            0.0,
+            35.0
+          ]
+        }
+      },
+      "gltfYUp": {
+        "assembled": {
+          "position": [
+            -0.0225,
+            0.01067,
+            -0.02
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "position": [
+            -0.0225,
+            0.04567,
+            -0.02
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "glbVerification": {
+        "positionErrorMm": 1e-06,
+        "rotationErrorDeg": 0.0,
+        "scaleError": 0.0,
+        "withinTolerance": true
+      }
+    },
+    {
+      "name": "KAIROS_PWR_INDUCTOR_2",
+      "group": "PCB_ASSEMBLY",
+      "order": 5,
+      "animationIndex": 68,
+      "timing": {
+        "startProgress": 0.42,
+        "endProgress": 0.68,
+        "easing": "cubicInOut"
+      },
+      "blenderZUp": {
+        "assembled": {
+          "locationM": [
+            -0.0225,
+            0.029,
+            0.01067
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "locationM": [
+            -0.0225,
+            0.029,
+            0.04567
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "offsetMm": [
+            0.0,
+            0.0,
+            35.0
+          ]
+        }
+      },
+      "gltfYUp": {
+        "assembled": {
+          "position": [
+            -0.0225,
+            0.01067,
+            -0.029
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "position": [
+            -0.0225,
+            0.04567,
+            -0.029
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "glbVerification": {
+        "positionErrorMm": 1.2e-06,
+        "rotationErrorDeg": 0.0,
+        "scaleError": 0.0,
+        "withinTolerance": true
+      }
+    },
+    {
+      "name": "KAIROS_WIFI_ADHESIVE_PAD_01",
+      "group": "WIRELESS_ASSEMBLY",
+      "order": 6,
+      "animationIndex": 69,
+      "timing": {
+        "startProgress": 0.54,
+        "endProgress": 0.78,
+        "easing": "cubicInOut"
+      },
+      "blenderZUp": {
+        "assembled": {
+          "locationM": [
+            -0.0255,
+            -0.05675,
+            0.0255
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "locationM": [
+            -0.0255,
+            -0.10175,
+            0.0355
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "offsetMm": [
+            0.0,
+            -45.0,
+            10.0
+          ]
+        }
+      },
+      "gltfYUp": {
+        "assembled": {
+          "position": [
+            -0.0255,
+            0.0255,
+            0.05675
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "position": [
+            -0.0255,
+            0.0355,
+            0.10175
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "glbVerification": {
+        "positionErrorMm": 8e-07,
+        "rotationErrorDeg": 0.0,
+        "scaleError": 0.0,
+        "withinTolerance": true
+      }
+    },
+    {
+      "name": "KAIROS_WIFI_ADHESIVE_PAD_02",
+      "group": "WIRELESS_ASSEMBLY",
+      "order": 6,
+      "animationIndex": 70,
+      "timing": {
+        "startProgress": 0.54,
+        "endProgress": 0.78,
+        "easing": "cubicInOut"
+      },
+      "blenderZUp": {
+        "assembled": {
+          "locationM": [
+            0.0255,
+            -0.05675,
+            0.0255
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "locationM": [
+            0.0255,
+            -0.10175,
+            0.0355
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "offsetMm": [
+            0.0,
+            -45.0,
+            10.0
+          ]
+        }
+      },
+      "gltfYUp": {
+        "assembled": {
+          "position": [
+            0.0255,
+            0.0255,
+            0.05675
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "position": [
+            0.0255,
+            0.0355,
+            0.10175
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "glbVerification": {
+        "positionErrorMm": 8e-07,
+        "rotationErrorDeg": 0.0,
+        "scaleError": 0.0,
+        "withinTolerance": true
+      }
+    },
+    {
+      "name": "KAIROS_WIFI_ANTENNA_01",
+      "group": "WIRELESS_ASSEMBLY",
+      "order": 6,
+      "animationIndex": 71,
+      "timing": {
+        "startProgress": 0.54,
+        "endProgress": 0.78,
+        "easing": "cubicInOut"
+      },
+      "blenderZUp": {
+        "assembled": {
+          "locationM": [
+            -0.0055,
+            -0.05375,
+            0.0255
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "locationM": [
+            -0.0055,
+            -0.09875,
+            0.0355
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "offsetMm": [
+            0.0,
+            -45.0,
+            10.0
+          ]
+        }
+      },
+      "gltfYUp": {
+        "assembled": {
+          "position": [
+            -0.0055,
+            0.0255,
+            0.05375
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "position": [
+            -0.0055,
+            0.0355,
+            0.09875
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "glbVerification": {
+        "positionErrorMm": 1e-06,
+        "rotationErrorDeg": 0.0,
+        "scaleError": 0.0,
+        "withinTolerance": true
+      }
+    },
+    {
+      "name": "KAIROS_WIFI_ANTENNA_02",
+      "group": "WIRELESS_ASSEMBLY",
+      "order": 6,
+      "animationIndex": 72,
+      "timing": {
+        "startProgress": 0.54,
+        "endProgress": 0.78,
+        "easing": "cubicInOut"
+      },
+      "blenderZUp": {
+        "assembled": {
+          "locationM": [
+            0.0055,
+            -0.05375,
+            0.0255
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "locationM": [
+            0.0055,
+            -0.09875,
+            0.0355
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "offsetMm": [
+            0.0,
+            -45.0,
+            10.0
+          ]
+        }
+      },
+      "gltfYUp": {
+        "assembled": {
+          "position": [
+            0.0055,
+            0.0255,
+            0.05375
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "position": [
+            0.0055,
+            0.0355,
+            0.09875
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "glbVerification": {
+        "positionErrorMm": 1e-06,
+        "rotationErrorDeg": 0.0,
+        "scaleError": 0.0,
+        "withinTolerance": true
+      }
+    },
+    {
+      "name": "KAIROS_WIFI_UFL_01",
+      "group": "WIRELESS_ASSEMBLY",
+      "order": 6,
+      "animationIndex": 73,
+      "timing": {
+        "startProgress": 0.54,
+        "endProgress": 0.78,
+        "easing": "cubicInOut"
+      },
+      "blenderZUp": {
+        "assembled": {
+          "locationM": [
+            0.0195,
+            -0.0395,
+            0.02222
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "locationM": [
+            0.0195,
+            -0.0845,
+            0.03222
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "offsetMm": [
+            0.0,
+            -45.0,
+            10.0
+          ]
+        }
+      },
+      "gltfYUp": {
+        "assembled": {
+          "position": [
+            0.0195,
+            0.02222,
+            0.0395
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "position": [
+            0.0195,
+            0.03222,
+            0.0845
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "glbVerification": {
+        "positionErrorMm": 2e-06,
+        "rotationErrorDeg": 0.0,
+        "scaleError": 0.0,
+        "withinTolerance": true
+      }
+    },
+    {
+      "name": "KAIROS_WIFI_UFL_02",
+      "group": "WIRELESS_ASSEMBLY",
+      "order": 6,
+      "animationIndex": 74,
+      "timing": {
+        "startProgress": 0.54,
+        "endProgress": 0.78,
+        "easing": "cubicInOut"
+      },
+      "blenderZUp": {
+        "assembled": {
+          "locationM": [
+            0.028,
+            -0.0395,
+            0.02222
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "locationM": [
+            0.028,
+            -0.0845,
+            0.03222
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "offsetMm": [
+            0.0,
+            -45.0,
+            10.0
+          ]
+        }
+      },
+      "gltfYUp": {
+        "assembled": {
+          "position": [
+            0.028,
+            0.02222,
+            0.0395
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "position": [
+            0.028,
+            0.03222,
+            0.0845
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "glbVerification": {
+        "positionErrorMm": 2.1e-06,
+        "rotationErrorDeg": 0.0,
+        "scaleError": 0.0,
+        "withinTolerance": true
+      }
+    },
+    {
+      "name": "KAIROS_IO_BRACKET",
+      "group": "REAR_IO_ASSEMBLY",
+      "order": 7,
+      "animationIndex": 75,
+      "timing": {
+        "startProgress": 0.64,
+        "endProgress": 0.86,
+        "easing": "cubicInOut"
+      },
+      "blenderZUp": {
+        "assembled": {
+          "locationM": [
+            0.0,
+            0.05614,
+            0.0184
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "locationM": [
+            0.0,
+            0.11814,
+            0.0184
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "offsetMm": [
+            0.0,
+            62.0,
+            0.0
+          ]
+        }
+      },
+      "gltfYUp": {
+        "assembled": {
+          "position": [
+            0.0,
+            0.0184,
+            -0.05614
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "position": [
+            0.0,
+            0.0184,
+            -0.11814
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "glbVerification": {
+        "positionErrorMm": 1.9e-06,
+        "rotationErrorDeg": 0.0,
+        "scaleError": 0.0,
+        "withinTolerance": true
+      }
+    },
+    {
+      "name": "KAIROS_IO_DC",
+      "group": "REAR_IO_ASSEMBLY",
+      "order": 7,
+      "animationIndex": 76,
+      "timing": {
+        "startProgress": 0.64,
+        "endProgress": 0.86,
+        "easing": "cubicInOut"
+      },
+      "blenderZUp": {
+        "assembled": {
+          "locationM": [
+            0.04,
+            0.058605,
+            0.016
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "locationM": [
+            0.04,
+            0.120605,
+            0.016
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "offsetMm": [
+            0.0,
+            62.0,
+            0.0
+          ]
+        }
+      },
+      "gltfYUp": {
+        "assembled": {
+          "position": [
+            0.04,
+            0.016,
+            -0.058605
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "position": [
+            0.04,
+            0.016,
+            -0.120605
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "glbVerification": {
+        "positionErrorMm": 1.2e-06,
+        "rotationErrorDeg": 0.0,
+        "scaleError": 0.0,
+        "withinTolerance": true
+      }
+    },
+    {
+      "name": "KAIROS_IO_FASTENERS",
+      "group": "REAR_IO_ASSEMBLY",
+      "order": 7,
+      "animationIndex": 77,
+      "timing": {
+        "startProgress": 0.64,
+        "endProgress": 0.86,
+        "easing": "cubicInOut"
+      },
+      "blenderZUp": {
+        "assembled": {
+          "locationM": [
+            0.0,
+            0.05395,
+            0.0183
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "locationM": [
+            0.0,
+            0.11595,
+            0.0183
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "offsetMm": [
+            0.0,
+            62.0,
+            0.0
+          ]
+        }
+      },
+      "gltfYUp": {
+        "assembled": {
+          "position": [
+            0.0,
+            0.0183,
+            -0.05395
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "position": [
+            0.0,
+            0.0183,
+            -0.11595
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "glbVerification": {
+        "positionErrorMm": 8e-07,
+        "rotationErrorDeg": 0.0,
+        "scaleError": 0.0,
+        "withinTolerance": true
+      }
+    },
+    {
+      "name": "KAIROS_IO_HDMI",
+      "group": "REAR_IO_ASSEMBLY",
+      "order": 7,
+      "animationIndex": 78,
+      "timing": {
+        "startProgress": 0.64,
+        "endProgress": 0.86,
+        "easing": "cubicInOut"
+      },
+      "blenderZUp": {
+        "assembled": {
+          "locationM": [
+            0.0165,
+            0.058355,
+            0.0155
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "locationM": [
+            0.0165,
+            0.120355,
+            0.0155
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "offsetMm": [
+            0.0,
+            62.0,
+            0.0
+          ]
+        }
+      },
+      "gltfYUp": {
+        "assembled": {
+          "position": [
+            0.0165,
+            0.0155,
+            -0.058355
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "position": [
+            0.0165,
+            0.0155,
+            -0.120355
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "glbVerification": {
+        "positionErrorMm": 3e-07,
+        "rotationErrorDeg": 0.0,
+        "scaleError": 0.0,
+        "withinTolerance": true
+      }
+    },
+    {
+      "name": "KAIROS_IO_RJ45",
+      "group": "REAR_IO_ASSEMBLY",
+      "order": 7,
+      "animationIndex": 79,
+      "timing": {
+        "startProgress": 0.64,
+        "endProgress": 0.86,
+        "easing": "cubicInOut"
+      },
+      "blenderZUp": {
+        "assembled": {
+          "locationM": [
+            -0.0015,
+            0.058355,
+            0.0174
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "locationM": [
+            -0.0015,
+            0.120355,
+            0.0174
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "offsetMm": [
+            0.0,
+            62.0,
+            0.0
+          ]
+        }
+      },
+      "gltfYUp": {
+        "assembled": {
+          "position": [
+            -0.0015,
+            0.0174,
+            -0.058355
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "position": [
+            -0.0015,
+            0.0174,
+            -0.120355
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "glbVerification": {
+        "positionErrorMm": 3e-07,
+        "rotationErrorDeg": 0.0,
+        "scaleError": 0.0,
+        "withinTolerance": true
+      }
+    },
+    {
+      "name": "KAIROS_IO_USB_A_01",
+      "group": "REAR_IO_ASSEMBLY",
+      "order": 7,
+      "animationIndex": 80,
+      "timing": {
+        "startProgress": 0.64,
+        "endProgress": 0.86,
+        "easing": "cubicInOut"
+      },
+      "blenderZUp": {
+        "assembled": {
+          "locationM": [
+            -0.0365,
+            0.058355,
+            0.01825
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "locationM": [
+            -0.0365,
+            0.120355,
+            0.01825
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "offsetMm": [
+            0.0,
+            62.0,
+            0.0
+          ]
+        }
+      },
+      "gltfYUp": {
+        "assembled": {
+          "position": [
+            -0.0365,
+            0.01825,
+            -0.058355
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "position": [
+            -0.0365,
+            0.01825,
+            -0.120355
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "glbVerification": {
+        "positionErrorMm": 6e-07,
+        "rotationErrorDeg": 0.0,
+        "scaleError": 0.0,
+        "withinTolerance": true
+      }
+    },
+    {
+      "name": "KAIROS_IO_USB_A_02",
+      "group": "REAR_IO_ASSEMBLY",
+      "order": 7,
+      "animationIndex": 81,
+      "timing": {
+        "startProgress": 0.64,
+        "endProgress": 0.86,
+        "easing": "cubicInOut"
+      },
+      "blenderZUp": {
+        "assembled": {
+          "locationM": [
+            -0.0195,
+            0.058355,
+            0.01825
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "locationM": [
+            -0.0195,
+            0.120355,
+            0.01825
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "offsetMm": [
+            0.0,
+            62.0,
+            0.0
+          ]
+        }
+      },
+      "gltfYUp": {
+        "assembled": {
+          "position": [
+            -0.0195,
+            0.01825,
+            -0.058355
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "position": [
+            -0.0195,
+            0.01825,
+            -0.120355
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "glbVerification": {
+        "positionErrorMm": 5e-07,
+        "rotationErrorDeg": 0.0,
+        "scaleError": 0.0,
+        "withinTolerance": true
+      }
+    },
+    {
+      "name": "KAIROS_IO_USB_C",
+      "group": "REAR_IO_ASSEMBLY",
+      "order": 7,
+      "animationIndex": 82,
+      "timing": {
+        "startProgress": 0.64,
+        "endProgress": 0.86,
+        "easing": "cubicInOut"
+      },
+      "blenderZUp": {
+        "assembled": {
+          "locationM": [
+            0.03,
+            0.058355,
+            0.0155
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "locationM": [
+            0.03,
+            0.120355,
+            0.0155
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "offsetMm": [
+            0.0,
+            62.0,
+            0.0
+          ]
+        }
+      },
+      "gltfYUp": {
+        "assembled": {
+          "position": [
+            0.03,
+            0.0155,
+            -0.058355
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "position": [
+            0.03,
+            0.0155,
+            -0.120355
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "glbVerification": {
+        "positionErrorMm": 7e-07,
+        "rotationErrorDeg": 0.0,
+        "scaleError": 0.0,
+        "withinTolerance": true
+      }
+    },
+    {
+      "name": "KAIROS_BOTTOM_PANEL",
+      "group": "BOTTOM_PANEL",
+      "order": 8,
+      "animationIndex": 83,
+      "timing": {
+        "startProgress": 0.72,
+        "endProgress": 0.92,
+        "easing": "cubicInOut"
+      },
+      "blenderZUp": {
+        "assembled": {
+          "locationM": [
+            0.0,
+            0.0,
+            -5e-05
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "locationM": [
+            0.0,
+            0.0,
+            -0.03405
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "offsetMm": [
+            0.0,
+            0.0,
+            -34.0
+          ]
+        }
+      },
+      "gltfYUp": {
+        "assembled": {
+          "position": [
+            0.0,
+            -5e-05,
+            -0.0
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "position": [
+            0.0,
+            -0.03405,
+            -0.0
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "glbVerification": {
+        "positionErrorMm": 0.0,
+        "rotationErrorDeg": 0.0,
+        "scaleError": 0.0,
+        "withinTolerance": true
+      }
+    },
+    {
+      "name": "KAIROS_RUBBER_FOOT_FL",
+      "group": "RUBBER_FEET",
+      "order": 9,
+      "animationIndex": 84,
+      "timing": {
+        "startProgress": 0.73,
+        "endProgress": 1.0,
+        "easing": "cubicInOut"
+      },
+      "blenderZUp": {
+        "assembled": {
+          "locationM": [
+            -0.0445,
+            -0.0445,
+            -0.003
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "locationM": [
+            -0.0445,
+            -0.0445,
+            -0.057
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "offsetMm": [
+            0.0,
+            0.0,
+            -54.0
+          ]
+        }
+      },
+      "gltfYUp": {
+        "assembled": {
+          "position": [
+            -0.0445,
+            -0.003,
+            0.0445
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "position": [
+            -0.0445,
+            -0.057,
+            0.0445
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "glbVerification": {
+        "positionErrorMm": 1.1e-06,
+        "rotationErrorDeg": 0.0,
+        "scaleError": 0.0,
+        "withinTolerance": true
+      }
+    },
+    {
+      "name": "KAIROS_RUBBER_FOOT_FR",
+      "group": "RUBBER_FEET",
+      "order": 9,
+      "animationIndex": 85,
+      "timing": {
+        "startProgress": 0.73,
+        "endProgress": 1.0,
+        "easing": "cubicInOut"
+      },
+      "blenderZUp": {
+        "assembled": {
+          "locationM": [
+            0.0445,
+            -0.0445,
+            -0.003
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "locationM": [
+            0.0445,
+            -0.0445,
+            -0.057
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "offsetMm": [
+            0.0,
+            0.0,
+            -54.0
+          ]
+        }
+      },
+      "gltfYUp": {
+        "assembled": {
+          "position": [
+            0.0445,
+            -0.003,
+            0.0445
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "position": [
+            0.0445,
+            -0.057,
+            0.0445
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "glbVerification": {
+        "positionErrorMm": 1.1e-06,
+        "rotationErrorDeg": 0.0,
+        "scaleError": 0.0,
+        "withinTolerance": true
+      }
+    },
+    {
+      "name": "KAIROS_RUBBER_FOOT_RL",
+      "group": "RUBBER_FEET",
+      "order": 9,
+      "animationIndex": 86,
+      "timing": {
+        "startProgress": 0.73,
+        "endProgress": 1.0,
+        "easing": "cubicInOut"
+      },
+      "blenderZUp": {
+        "assembled": {
+          "locationM": [
+            -0.0445,
+            0.0445,
+            -0.003
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "locationM": [
+            -0.0445,
+            0.0445,
+            -0.057
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "offsetMm": [
+            0.0,
+            0.0,
+            -54.0
+          ]
+        }
+      },
+      "gltfYUp": {
+        "assembled": {
+          "position": [
+            -0.0445,
+            -0.003,
+            -0.0445
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "position": [
+            -0.0445,
+            -0.057,
+            -0.0445
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "glbVerification": {
+        "positionErrorMm": 1.1e-06,
+        "rotationErrorDeg": 0.0,
+        "scaleError": 0.0,
+        "withinTolerance": true
+      }
+    },
+    {
+      "name": "KAIROS_RUBBER_FOOT_RR",
+      "group": "RUBBER_FEET",
+      "order": 9,
+      "animationIndex": 87,
+      "timing": {
+        "startProgress": 0.73,
+        "endProgress": 1.0,
+        "easing": "cubicInOut"
+      },
+      "blenderZUp": {
+        "assembled": {
+          "locationM": [
+            0.0445,
+            0.0445,
+            -0.003
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "locationM": [
+            0.0445,
+            0.0445,
+            -0.057
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "offsetMm": [
+            0.0,
+            0.0,
+            -54.0
+          ]
+        }
+      },
+      "gltfYUp": {
+        "assembled": {
+          "position": [
+            0.0445,
+            -0.003,
+            -0.0445
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "position": [
+            0.0445,
+            -0.057,
+            -0.0445
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "glbVerification": {
+        "positionErrorMm": 1.1e-06,
+        "rotationErrorDeg": 0.0,
+        "scaleError": 0.0,
+        "withinTolerance": true
+      }
+    },
+    {
+      "name": "KAIROS_MAIN_ENCLOSURE",
+      "group": "MAIN_ENCLOSURE",
+      "order": 0,
+      "animationIndex": 88,
+      "timing": {
+        "startProgress": 0.0,
+        "endProgress": 1.0,
+        "easing": "linear"
+      },
+      "blenderZUp": {
+        "assembled": {
+          "locationM": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "locationM": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "rotationEulerRad": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "offsetMm": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "gltfYUp": {
+        "assembled": {
+          "position": [
+            0.0,
+            0.0,
+            -0.0
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        },
+        "exploded": {
+          "position": [
+            0.0,
+            0.0,
+            -0.0
+          ],
+          "quaternion": [
+            0.0,
+            0.0,
+            -0.0,
+            1.0
+          ],
+          "scale": [
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "glbVerification": {
+        "positionErrorMm": 0.0,
+        "rotationErrorDeg": 0.0,
+        "scaleError": 0.0,
+        "withinTolerance": true
+      }
+    }
+  ]
+}
