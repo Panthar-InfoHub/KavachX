@@ -1,22 +1,31 @@
-import HomeClient from "@/components/home-client";
-import HomeComponent from "@/components/HomePage";
+import Faq from "@/components/faq";
+import CTA from "@/components/cta";
+import { KairosExperience } from "@/components/home/KairosExperience";
+import { KairosHomepageShowcase } from "@/components/home/KairosHomepageShowcase";
+import { ProductEcosystem } from "@/components/home/ProductEcosystem";
+import { PremiumHero } from "@/components/home/PremiumHero";
 import { SchemaMarkup } from "@/components/seo/schema-markup";
-import { Metadata } from "next";
+import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "KavachX | Safety Infrastructure for Organizations",
-  description: "Intelligent Home Security. Monitor your home, family, and spaces from anywhere in the world. The Kavach Kairos brings AI-driven CCTV analytics directly to your front door.",
+  title: "KavachX | Two Products. One Safety Ecosystem.",
+  description: "Discover Suraksha Kavach personal safety and KAIROS AI edge intelligence for real-world safety across homes, businesses and communities.",
   keywords: [
-    "Safety Infrastructure for Organizations",
-    "KAIROS AI edge box",
-    "Intelligent Home Security",
-    "real-time CCTV analytics",
     "KavachX",
+    "Suraksha Kavach",
+    "KAIROS AI edge box",
+    "personal safety app India",
+    "AI-powered CCTV monitoring",
   ],
   openGraph: {
-    title: "KavachX | Safety Infrastructure for Organizations",
-    description: "Intelligent Home Security and Enterprise Safety Infrastructure with the KAIROS AI edge box.",
+    title: "KavachX | Two Products. One Safety Ecosystem.",
+    description: "Personal protection on the move. Intelligent monitoring when you're away.",
     url: "/",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "KavachX | Safety, intelligently connected",
+    description: "Explore Suraksha Kavach and KAIROS from KavachX.",
   },
 };
 
@@ -27,15 +36,19 @@ export default function HomePage() {
     "name": "KavachX",
     "url": "https://kavachx.io",
     "logo": "https://kavachx.io/images/logo.png",
-    "description": "KavachX provides Safety Infrastructure for Organizations and Intelligent Home Security through the KAIROS AI edge box.",
-    "sameAs": []
+    "description": "KavachX provides personal safety through Suraksha Kavach and AI edge intelligence through KAIROS.",
+    "sameAs": [],
   };
 
   return (
     <>
       <SchemaMarkup schema={schema} />
-      <HomeClient />
-      <HomeComponent />
+      <PremiumHero />
+      <KairosHomepageShowcase />
+      <ProductEcosystem />
+      <KairosExperience />
+      <Faq />
+      <CTA />
     </>
   );
 }
