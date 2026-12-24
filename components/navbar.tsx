@@ -4,15 +4,25 @@ import React, { useState, useRef, useEffect } from "react";
 import { motion, AnimatePresence } from "motion/react";
 import { type Variants } from "motion";
 import { NavbarConfig } from "@/types/navbar";
-import Image from "next/image";
 import { cn } from "@/lib/utils";
+import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { trackEvent } from "@/lib/analytics";
-import { usePreBooking } from "@/components/pre-booking-context";
+import { Menu, X } from "lucide-react";
 
 const NAVBAR_CONFIG: NavbarConfig = {
-    logo: <Image src="/images/logo.png" alt="KavachX Logo" width={140} height={40} className="h-8 w-auto object-contain" />,
+    logo: (
+        <Image
+            src="/kavachx-wordmark.svg"
+            alt="KavachX."
+            width={141}
+            height={19}
+            priority
+            unoptimized
+            className="h-[18px] w-auto sm:h-[19px]"
+        />
+    ),
     cta: {
         one: { text: "Contact Us", href: "/contact", variant: "primary" },
         // two: { text: "Sign up", href: "#", variant: "secondary" },
@@ -70,12 +80,7 @@ type AnimationDirection = "right-to-left" | "left-to-right";
 
 export const Navbar: React.FC = () => {
     const pathname = usePathname();
-    const { openPreBooking } = usePreBooking();
     const config = NAVBAR_CONFIG;
-
-    if (pathname?.startsWith("/admin")) {
-        return null;
-    }
 
     const [activeMenuItemIndex, setActiveMenuItemIndex] = useState<number | null>(
         null
@@ -92,11 +97,13 @@ export const Navbar: React.FC = () => {
         useState<number | null>(null);
 
     const [isNavVisible, setIsNavVisible] = useState(true);
+    const [isScrolled, setIsScrolled] = useState(false);
     const lastScrollY = useRef(0);
 
     useEffect(() => {
         const handleScroll = () => {
             const currentScrollY = window.scrollY;
+            setIsScrolled(currentScrollY > 24);
 
             // Always keep visible if mobile menu or dropdown is open
             if (isMobileMenuOpen || isDropdownOpen) {
@@ -128,14 +135,6 @@ export const Navbar: React.FC = () => {
         window.addEventListener("scroll", handleScroll, { passive: true });
         return () => window.removeEventListener("scroll", handleScroll);
     }, [isMobileMenuOpen, isDropdownOpen]);
-
-    // Reset all menu states when route changes
-    useEffect(() => {
-        setIsMobileMenuOpen(false);
-        setIsDropdownOpen(false);
-        setActiveMenuItemIndex(null);
-        setMobileActiveDropdownIndex(null);
-    }, [pathname]);
 
     useEffect(() => {
         if (
@@ -211,24 +210,39 @@ export const Navbar: React.FC = () => {
         open: { opacity: 1, pointerEvents: "auto" },
     };
 
+    if (pathname?.startsWith("/admin")) {
+        return null;
+    }
+
+    const isHome = pathname === "/";
+
     return (
         <motion.nav
             initial={{ y: 0 }}
             animate={{ y: isNavVisible ? "0%" : "-100%" }}
             transition={{ duration: 0.35, ease: "easeInOut" }}
-            className="fixed top-0 left-0 right-0 w-full z-[100] font-syne bg-black/90 backdrop-blur-md border-b border-white/10 text-white"
+            className={cn(
+                "fixed top-0 left-0 right-0 z-[100] w-full font-syne text-[#172333] backdrop-blur-[18px] transition-colors duration-200",
+                isHome && !isScrolled
+                    ? "h-[72px] lg:h-[91px] bg-white/55"
+                    : "h-[72px] lg:h-[84px] bg-[#f4f6f9]/92 border-b border-black/[0.06] shadow-[0_1px_12px_rgba(17,24,42,0.06)]"
+            )}
         >
-            <div className="flex items-center justify-between h-16 max-w-7xl  mx-auto px-4">
+            <div className="mx-auto flex h-full w-full max-w-[1470px] items-center justify-between px-5 sm:px-8 lg:px-12 xl:px-[93px]">
                 {/* Logo */}
-                <div className="relative max-w-32 h-full w-full flex justify-center items-center">
-                    <Link href="/">
+                <div className="relative flex shrink-0 items-center">
+                    <Link
+                        href="/"
+                        className="inline-flex items-center rounded-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#11182A]/30"
+                        aria-label="KavachX home"
+                    >
                         {config.logo}
                     </Link>
                 </div>
 
                 {/* Desktop Menu */}
                 <ul
-                    className="hidden xl:flex items-center gap-6 xl:gap-7 mx-4 xl:mx-8 shrink-0"
+                    className="hidden shrink-0 items-center gap-5 lg:flex lg:gap-6 xl:gap-[32px]"
                     onMouseLeave={closeDropdown}
                 >
                     {config.menu.map((item, index) => {
@@ -244,10 +258,10 @@ export const Navbar: React.FC = () => {
                                     href={item.href || "#"}
                                     aria-current={isActive ? "page" : undefined}
                                     className={cn(
-                                        "relative inline-flex items-center text-sm transition whitespace-nowrap py-1 rounded-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/60",
+                                        "relative inline-flex items-center font-sans text-[14px] leading-none tracking-[-0.01em] transition-colors whitespace-nowrap py-1 rounded-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#11182A]/30",
                                         isActive
-                                            ? "text-white font-semibold"
-                                            : "text-white/75 hover:text-white"
+                                            ? "text-[#11182A] font-semibold"
+                                            : "text-[#3B4554] hover:text-[#0E172B] font-medium"
                                     )}
                                 >
                                     {item.label}
@@ -256,14 +270,14 @@ export const Navbar: React.FC = () => {
                                 {isActive && !showDropdownUnderline && (
                                     <span
                                         aria-hidden="true"
-                                        className="absolute -bottom-[3px] left-0 right-0 h-[1.5px] rounded-full bg-white"
+                                        className="absolute -bottom-[3px] left-0 right-0 h-[1.5px] rounded-full bg-[#11182A]"
                                     />
                                 )}
 
                                 {showDropdownUnderline && (
                                     <motion.div
                                         layoutId="underline"
-                                        className="absolute bottom-[-6px] left-0 right-0 h-[1px] bg-white/80"
+                                        className="absolute bottom-[-6px] left-0 right-0 h-[1px] bg-[#11182A]/80"
                                     />
                                 )}
                             </li>
@@ -272,7 +286,7 @@ export const Navbar: React.FC = () => {
                 </ul>
 
                 {/* CTA */}
-                <div className="hidden xl:flex items-center gap-4 shrink-0">
+                <div className="hidden lg:flex items-center shrink-0">
                     {
                         config.cta.one && (
                             <Link
@@ -285,9 +299,27 @@ export const Navbar: React.FC = () => {
                                         destination: config.cta.one?.href || "/contact",
                                     },
                                 })}
-                                className={cn("text-sm text-white/70 transition whitespace-nowrap", config.cta.one?.variant === "primary" ? "bg-white text-black px-4 py-1.5 rounded-full font-medium whitespace-nowrap shrink-0" : "")}
+                                className="group inline-flex h-[46px] min-w-[154px] items-center justify-between gap-[14px] rounded-full border-[1.35px] border-white/80 bg-[linear-gradient(180deg,rgba(255,255,255,0.58)_0%,rgba(219,219,219,0.34)_25%,rgba(194,199,207,0.28)_68%,rgba(219,223,230,0.36)_100%)] pl-[23px] pr-[7px] font-sans text-[13.5px] font-semibold tracking-[-0.01em] text-[#172333] shadow-[0_8px_18px_-3px_rgba(61,66,77,0.17),inset_0_1px_0_rgba(255,255,255,0.85)] backdrop-blur-md transition-transform duration-200 hover:-translate-y-px whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#11182A]/30"
                             >
-                                {config.cta.one?.text}
+                                <span>{config.cta.one?.text}</span>
+                                <span className="flex h-[32px] w-[32px] shrink-0 items-center justify-center rounded-full bg-[#11182A] text-white transition-transform duration-200 group-hover:scale-[1.04]">
+                                    <svg
+                                        width="12"
+                                        height="12"
+                                        viewBox="0 0 12 12"
+                                        fill="none"
+                                        xmlns="http://www.w3.org/2000/svg"
+                                        aria-hidden="true"
+                                    >
+                                        <path
+                                            d="M2.625 9.375L9.375 2.625M9.375 8.25V2.625H3.75"
+                                            stroke="currentColor"
+                                            strokeWidth="1.275"
+                                            strokeLinecap="round"
+                                            strokeLinejoin="round"
+                                        />
+                                    </svg>
+                                </span>
                             </Link>
                         )
                     }
@@ -295,19 +327,19 @@ export const Navbar: React.FC = () => {
 
                 {/* Mobile Toggle */}
                 <button
-                    className="xl:hidden text-2xl z-[70] relative w-10 h-10 flex items-center justify-center text-white"
+                    className="lg:hidden text-[#11182A] z-[70] relative w-10 h-10 flex items-center justify-center rounded-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#11182A]/30"
                     onClick={toggleMobileMenu}
                     aria-label="Toggle Menu"
                     aria-expanded={isMobileMenuOpen}
                 >
-                    {isMobileMenuOpen ? "✕" : "☰"}
+                    {isMobileMenuOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
                 </button>
             </div>
 
             {/* Mobile Menu Overlay */}
             <AnimatePresence>
                 {isMobileMenuOpen && (
-                    <div className="fixed inset-0 z-[120] xl:hidden">
+                    <div className="fixed inset-0 z-[120] lg:hidden">
                         {/* Backdrop Blur */}
                         <motion.div
                             initial={{ opacity: 0 }}

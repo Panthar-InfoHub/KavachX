@@ -1,6 +1,6 @@
 import { Metadata } from "next";
 import { SchemaMarkup } from "@/components/seo/schema-markup";
-import VendorPageClient from "@/components/vendor-page-client";
+import { VendorPage } from "@/components/vendor/VendorPage";
 
 export const metadata: Metadata = {
   title: "Vendor Partner Program | KavachX",
@@ -51,7 +51,7 @@ export default function VendorProgramPage() {
   return (
     <>
       <SchemaMarkup schema={schema} />
-      <VendorPageClient />
+      <VendorPage />
     </>
   );
 }

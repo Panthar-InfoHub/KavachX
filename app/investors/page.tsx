@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import InvestorsPageClient from "@/components/investors-page-client";
+import { InvestorsPage as InvestorsView } from "@/components/investors/InvestorsPage";
 import { SchemaMarkup } from "@/components/seo/schema-markup";
 
 export const metadata: Metadata = {
@@ -50,7 +50,7 @@ export default function InvestorsPage() {
   return (
     <>
       <SchemaMarkup schema={schema} />
-      <InvestorsPageClient />
+      <InvestorsView />
     </>
   );
 }
